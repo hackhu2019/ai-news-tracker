@@ -1,5 +1,14 @@
 [
   {
+    "id": "https://techcrunch.com/?p=3192857",
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "pubDate": "Sat, 28 Nov 2026 20:45:00 +0000",
+    "source": "TechCrunch - Anthropic",
+    "category": "Claude",
+    "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+  },
+  {
     "id": "https://huggingface.co/blog/video-trainium3",
     "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
     "link": "https://huggingface.co/blog/video-trainium3",
@@ -1789,14 +1798,5 @@
     "source": "OpenAI Blog",
     "category": "ChatGPT",
     "summary": "How Greptile uses GPT-6 Astra to test user workflows, Daybreak to strengthen security, and Codex to reduce rework."
-  },
-  {
-    "id": "https://openai.com/index/introducing-gpt-6-1-terra",
-    "title": "Introducing GPT-6.1 Terra",
-    "link": "https://openai.com/index/introducing-gpt-6-1-terra",
-    "pubDate": "Mon, 26 Oct 2026 18:00:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "Delivering fast and capable computer use at scale"
   }
 ]
