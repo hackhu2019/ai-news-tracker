@@ -5,9 +5,18 @@
     <link>https://hackhu2019.github.io/ai-news-tracker/</link>
     <description>聚合 Claude、ChatGPT、Gemini 等一流 AI 模型的最新动态</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 20:45:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:29:31 +0000</lastBuildDate>
     <atom:link href="https://hackhu2019.github.io/ai-news-tracker/feed.xml" rel="self" type="application/rss+xml"/>
     
+    <item>
+      <title><![CDATA[Whatever you do with AI, don’t use it to secretly record your dates]]></title>
+      <link>https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/</link>
+      <guid>https://techcrunch.com/?p=3192903</guid>
+      <pubDate>Sun, 29 Nov 2026 21:29:31 +0000</pubDate>
+      <category>Claude</category>
+      <description><![CDATA[A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.]]></description>
+      <source url="https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/">TechCrunch - Anthropic</source>
+    </item>
     <item>
       <title><![CDATA[Anthropic denies that Claude is ‘trained to sabotage work’]]></title>
       <link>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</link>
@@ -448,15 +457,6 @@
       <category>Gemini</category>
       <description><![CDATA[]]></description>
       <source url="https://deepmind.google/blog/genie-4-is-now-available/">Google DeepMind Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Time-Series Models in the Streamhouse: A New Frontier and Use Cases]]></title>
-      <link>https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse</link>
-      <guid>https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse</guid>
-      <pubDate>Wed, 18 Nov 2026 15:00:23 GMT</pubDate>
-      <category>Open Source</category>
-      <description><![CDATA[]]></description>
-      <source url="https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse">Hugging Face Blog</source>
     </item>
   </channel>
 </rss>
