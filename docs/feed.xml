@@ -5,9 +5,90 @@
     <link>https://hackhu2019.github.io/ai-news-tracker/</link>
     <description>聚合 Claude、ChatGPT、Gemini 等一流 AI 模型的最新动态</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 21:29:31 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:15:02 GMT</lastBuildDate>
     <atom:link href="https://hackhu2019.github.io/ai-news-tracker/feed.xml" rel="self" type="application/rss+xml"/>
     
+    <item>
+      <title><![CDATA[State of Open Source on Hugging Face: Fall 2026]]></title>
+      <link>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</link>
+      <guid>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</guid>
+      <pubDate>Mon, 30 Nov 2026 22:15:02 GMT</pubDate>
+      <category>Open Source</category>
+      <description><![CDATA[]]></description>
+      <source url="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026">Hugging Face Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[Introducing Olmicro: Small, efficient hybrid models built in the open]]></title>
+      <link>https://huggingface.co/blog/allenai/olmicro</link>
+      <guid>https://huggingface.co/blog/allenai/olmicro</guid>
+      <pubDate>Mon, 30 Nov 2026 16:17:39 GMT</pubDate>
+      <category>Open Source</category>
+      <description><![CDATA[]]></description>
+      <source url="https://huggingface.co/blog/allenai/olmicro">Hugging Face Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[Anthropic delays its next AI model as Amodei calls for laws to slow the frontier]]></title>
+      <link>https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/</link>
+      <guid>https://techcrunch.com/?p=3193075</guid>
+      <pubDate>Mon, 30 Nov 2026 15:59:45 +0000</pubDate>
+      <category>Claude</category>
+      <description><![CDATA[Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.]]></description>
+      <source url="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/">TechCrunch - Anthropic</source>
+    </item>
+    <item>
+      <title><![CDATA[Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion]]></title>
+      <link>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</link>
+      <guid>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</guid>
+      <pubDate>Mon, 30 Nov 2026 15:10:01 GMT</pubDate>
+      <category>Open Source</category>
+      <description><![CDATA[]]></description>
+      <source url="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models">Hugging Face Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[AutoFA: Towards Targeted AI Improvement]]></title>
+      <link>https://huggingface.co/blog/nvidia/autofa</link>
+      <guid>https://huggingface.co/blog/nvidia/autofa</guid>
+      <pubDate>Mon, 30 Nov 2026 13:56:10 GMT</pubDate>
+      <category>Open Source</category>
+      <description><![CDATA[]]></description>
+      <source url="https://huggingface.co/blog/nvidia/autofa">Hugging Face Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[Edge AI in wonderland]]></title>
+      <link>https://huggingface.co/blog/Arm/edge-ai-in-wonderland</link>
+      <guid>https://huggingface.co/blog/Arm/edge-ai-in-wonderland</guid>
+      <pubDate>Mon, 30 Nov 2026 11:16:32 GMT</pubDate>
+      <category>Open Source</category>
+      <description><![CDATA[]]></description>
+      <source url="https://huggingface.co/blog/Arm/edge-ai-in-wonderland">Hugging Face Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[Netomi unlocks the agentic web for the enterprise]]></title>
+      <link>https://openai.com/business/customer-stories/netomi-2026</link>
+      <guid>https://openai.com/business/customer-stories/netomi-2026</guid>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
+      <category>ChatGPT</category>
+      <description><![CDATA[Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.]]></description>
+      <source url="https://openai.com/business/customer-stories/netomi-2026">OpenAI Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[People must remain in control of the future]]></title>
+      <link>https://openai.com/index/people-must-remain-in-control-of-the-future</link>
+      <guid>https://openai.com/index/people-must-remain-in-control-of-the-future</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <category>ChatGPT</category>
+      <description><![CDATA[OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.]]></description>
+      <source url="https://openai.com/index/people-must-remain-in-control-of-the-future">OpenAI Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[Smart Biz iT builds a cyber coach for small businesses with dots]]></title>
+      <link>https://openai.com/business/customer-stories/smart-biz-it-dots</link>
+      <guid>https://openai.com/business/customer-stories/smart-biz-it-dots</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <category>ChatGPT</category>
+      <description><![CDATA[Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.]]></description>
+      <source url="https://openai.com/business/customer-stories/smart-biz-it-dots">OpenAI Blog</source>
+    </item>
     <item>
       <title><![CDATA[Whatever you do with AI, don’t use it to secretly record your dates]]></title>
       <link>https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/</link>
@@ -376,87 +457,6 @@
       <category>ChatGPT</category>
       <description><![CDATA[Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.]]></description>
       <source url="https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast">OpenAI Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Deploying Daybreak Red]]></title>
-      <link>https://openai.com/business/learn/deploying-daybreak-red</link>
-      <guid>https://openai.com/business/learn/deploying-daybreak-red</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <category>ChatGPT</category>
-      <description><![CDATA[Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.]]></description>
-      <source url="https://openai.com/business/learn/deploying-daybreak-red">OpenAI Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[See PR scans in action]]></title>
-      <link>https://openai.com/business/learn/pr-scans-demo</link>
-      <guid>https://openai.com/business/learn/pr-scans-demo</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <category>ChatGPT</category>
-      <description><![CDATA[Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.]]></description>
-      <source url="https://openai.com/business/learn/pr-scans-demo">OpenAI Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Explore the Codex Security Plugin]]></title>
-      <link>https://openai.com/business/learn/codex-security-plugin-demo</link>
-      <guid>https://openai.com/business/learn/codex-security-plugin-demo</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <category>ChatGPT</category>
-      <description><![CDATA[Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.]]></description>
-      <source url="https://openai.com/business/learn/codex-security-plugin-demo">OpenAI Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Get started with Daybreak Blue]]></title>
-      <link>https://openai.com/business/learn/daybreak-blue-onboarding-demo</link>
-      <guid>https://openai.com/business/learn/daybreak-blue-onboarding-demo</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <category>ChatGPT</category>
-      <description><![CDATA[Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.]]></description>
-      <source url="https://openai.com/business/learn/daybreak-blue-onboarding-demo">OpenAI Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Anthropic reportedly prices IPO at $83 a share, above projected range]]></title>
-      <link>https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/</link>
-      <guid>https://techcrunch.com/?p=3190228</guid>
-      <pubDate>Wed, 18 Nov 2026 22:11:15 +0000</pubDate>
-      <category>Claude</category>
-      <description><![CDATA[The long-awaited IPO reportedly values the company at $1.5 trillion on a fully diluted basis.]]></description>
-      <source url="https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/">TechCrunch - Anthropic</source>
-    </item>
-    <item>
-      <title><![CDATA[Introducing Gemini 4 Neon]]></title>
-      <link>https://deepmind.google/blog/introducing-gemini-4-neon/</link>
-      <guid>https://deepmind.google/blog/introducing-gemini-4-neon/</guid>
-      <pubDate>Wed, 18 Nov 2026 21:35:43 +0000</pubDate>
-      <category>Gemini</category>
-      <description><![CDATA[]]></description>
-      <source url="https://deepmind.google/blog/introducing-gemini-4-neon/">Google DeepMind Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency]]></title>
-      <link>https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin</link>
-      <guid>https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin</guid>
-      <pubDate>Wed, 18 Nov 2026 19:54:56 GMT</pubDate>
-      <category>Open Source</category>
-      <description><![CDATA[]]></description>
-      <source url="https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin">Hugging Face Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Why your fine-tuning job takes longer than the FLOPs say]]></title>
-      <link>https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time</link>
-      <guid>https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time</guid>
-      <pubDate>Wed, 18 Nov 2026 18:53:43 GMT</pubDate>
-      <category>Open Source</category>
-      <description><![CDATA[]]></description>
-      <source url="https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time">Hugging Face Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Genie 4 is now available]]></title>
-      <link>https://deepmind.google/blog/genie-4-is-now-available/</link>
-      <guid>https://deepmind.google/blog/genie-4-is-now-available/</guid>
-      <pubDate>Wed, 18 Nov 2026 18:13:42 +0000</pubDate>
-      <category>Gemini</category>
-      <description><![CDATA[]]></description>
-      <source url="https://deepmind.google/blog/genie-4-is-now-available/">Google DeepMind Blog</source>
     </item>
   </channel>
 </rss>
