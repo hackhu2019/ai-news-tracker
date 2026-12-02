@@ -1,5 +1,50 @@
 [
   {
+    "id": "https://techcrunch.com/?p=3194181",
+    "title": "You can now use Claude by talking to your Apple Watch",
+    "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+    "pubDate": "Tue, 01 Dec 2026 23:25:16 +0000",
+    "source": "TechCrunch - Anthropic",
+    "category": "Claude",
+    "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands."
+  },
+  {
+    "id": "https://techcrunch.com/?p=3194081",
+    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+    "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+    "pubDate": "Tue, 01 Dec 2026 18:59:25 +0000",
+    "source": "TechCrunch - Anthropic",
+    "category": "Claude",
+    "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomo"
+  },
+  {
+    "id": "https://openai.com/index/openai-aws-reinvent-2026",
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "link": "https://openai.com/index/openai-aws-reinvent-2026",
+    "pubDate": "Tue, 01 Dec 2026 16:30:00 GMT",
+    "source": "OpenAI Blog",
+    "category": "ChatGPT",
+    "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+  },
+  {
+    "id": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "pubDate": "Tue, 01 Dec 2026 15:56:55 GMT",
+    "source": "Hugging Face Blog",
+    "category": "Open Source",
+    "summary": ""
+  },
+  {
+    "id": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "pubDate": "Tue, 01 Dec 2026 15:50:26 GMT",
+    "source": "Hugging Face Blog",
+    "category": "Open Source",
+    "summary": ""
+  },
+  {
     "id": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
     "title": "State of Open Source on Hugging Face: Fall 2026",
     "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
@@ -1753,50 +1798,5 @@
     "source": "TechCrunch - Anthropic",
     "category": "Claude",
     "summary": "The frontier lab is lifting the curtain on how users spend money on its models ahead of a planned IPO."
-  },
-  {
-    "id": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
-    "title": "Gemini 4 Carbon: Our next frontier model",
-    "link": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
-    "pubDate": "Wed, 28 Oct 2026 17:00:58 +0000",
-    "source": "Google DeepMind Blog",
-    "category": "Gemini",
-    "summary": ""
-  },
-  {
-    "id": "https://huggingface.co/blog/nvidia/nemotron-transcribe-granary",
-    "title": "NVIDIA Nemotron 3.5 Transcribe and Granary v2: Intelligent Multilingual Transcription You Can Prompt and Adapt",
-    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-granary",
-    "pubDate": "Wed, 28 Oct 2026 14:58:17 GMT",
-    "source": "Hugging Face Blog",
-    "category": "Open Source",
-    "summary": ""
-  },
-  {
-    "id": "https://openai.com/index/openai-servicenow-partnership-expansion",
-    "title": "OpenAI and ServiceNow expand partnership across enterprise workflows",
-    "link": "https://openai.com/index/openai-servicenow-partnership-expansion",
-    "pubDate": "Wed, 28 Oct 2026 13:15:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "OpenAI and ServiceNow expand their partnership to bring OpenAI models and agents into ServiceNow and ServiceNow workflows into ChatGPT and Codex."
-  },
-  {
-    "id": "https://openai.com/index/the-future-of-the-firm",
-    "title": "The future of the firm",
-    "link": "https://openai.com/index/the-future-of-the-firm",
-    "pubDate": "Wed, 28 Oct 2026 10:00:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "How AI might enter the org chart—beneath, beside, and between us."
-  },
-  {
-    "id": "https://openai.com/index/legora",
-    "title": "Legora is building the agentic operating system for legal work",
-    "link": "https://openai.com/index/legora",
-    "pubDate": "Wed, 28 Oct 2026 09:30:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "See how Legora uses OpenAI models, ChatGPT, and Codex to accelerate legal workflows, expand contract analysis, and free lawyers to focus on higher-value work."
   }
 ]
