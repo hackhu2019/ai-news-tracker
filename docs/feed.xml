@@ -5,9 +5,72 @@
     <link>https://hackhu2019.github.io/ai-news-tracker/</link>
     <description>聚合 Claude、ChatGPT、Gemini 等一流 AI 模型的最新动态</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 03 Dec 2026 05:01:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 16:00:00 GMT</lastBuildDate>
     <atom:link href="https://hackhu2019.github.io/ai-news-tracker/feed.xml" rel="self" type="application/rss+xml"/>
     
+    <item>
+      <title><![CDATA[Expanding AI access for California’s public servants]]></title>
+      <link>https://openai.com/index/expanding-ai-access-california-government</link>
+      <guid>https://openai.com/index/expanding-ai-access-california-government</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <category>ChatGPT</category>
+      <description><![CDATA[Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.]]></description>
+      <source url="https://openai.com/index/expanding-ai-access-california-government">OpenAI Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[Ash: a leading Physical AI model built for the edge]]></title>
+      <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</link>
+      <guid>https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</guid>
+      <pubDate>Fri, 04 Dec 2026 15:30:06 GMT</pubDate>
+      <category>Open Source</category>
+      <description><![CDATA[]]></description>
+      <source url="https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model">Hugging Face Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[Welcome Qwen 4: Cutting-edge intelligence on-device]]></title>
+      <link>https://huggingface.co/blog/qwen4</link>
+      <guid>https://huggingface.co/blog/qwen4</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Open Source</category>
+      <description><![CDATA[]]></description>
+      <source url="https://huggingface.co/blog/qwen4">Hugging Face Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[Molmo 3: Bringing 3D understanding and grounding to an open vision-language model]]></title>
+      <link>https://huggingface.co/blog/allenai/molmo3</link>
+      <guid>https://huggingface.co/blog/allenai/molmo3</guid>
+      <pubDate>Thu, 03 Dec 2026 15:55:32 GMT</pubDate>
+      <category>Open Source</category>
+      <description><![CDATA[]]></description>
+      <source url="https://huggingface.co/blog/allenai/molmo3">Hugging Face Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[Intuit and OpenAI build NightFalcon to secure complex workflows]]></title>
+      <link>https://openai.com/business/customer-stories/intuit</link>
+      <guid>https://openai.com/business/customer-stories/intuit</guid>
+      <pubDate>Thu, 03 Dec 2026 14:00:00 GMT</pubDate>
+      <category>ChatGPT</category>
+      <description><![CDATA[NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.]]></description>
+      <source url="https://openai.com/business/customer-stories/intuit">OpenAI Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[How we measure alignment]]></title>
+      <link>https://openai.com/index/how-we-measure-alignment</link>
+      <guid>https://openai.com/index/how-we-measure-alignment</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <category>ChatGPT</category>
+      <description><![CDATA[We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.]]></description>
+      <source url="https://openai.com/index/how-we-measure-alignment">OpenAI Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[Pillsbury is rethinking access to its collective legal knowledge]]></title>
+      <link>https://openai.com/business/customer-stories/pillsbury</link>
+      <guid>https://openai.com/business/customer-stories/pillsbury</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
+      <category>ChatGPT</category>
+      <description><![CDATA[Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.]]></description>
+      <source url="https://openai.com/business/customer-stories/pillsbury">OpenAI Blog</source>
+    </item>
     <item>
       <title><![CDATA[VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs]]></title>
       <link>https://huggingface.co/blog/qvac/visionpsy2-blog</link>
@@ -133,6 +196,24 @@
       <category>Claude</category>
       <description><![CDATA[New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomo]]></description>
       <source url="https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/">TechCrunch - Anthropic</source>
+    </item>
+    <item>
+      <title><![CDATA[CellGemma: Predicting cell responses to help accelerate cancer research]]></title>
+      <link>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</link>
+      <guid>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</guid>
+      <pubDate>Tue, 01 Dec 2026 17:01:46 +0000</pubDate>
+      <category>Gemini</category>
+      <description><![CDATA[]]></description>
+      <source url="https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/">Google DeepMind Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[Accurate scientific data curation and citation verification with Google Antigravity]]></title>
+      <link>https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</link>
+      <guid>https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</guid>
+      <pubDate>Tue, 01 Dec 2026 16:58:29 +0000</pubDate>
+      <category>Gemini</category>
+      <description><![CDATA[New Scientific Literature customizations to turn papers into datasets and verified manuscripts.]]></description>
+      <source url="https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/">Google DeepMind Blog</source>
     </item>
     <item>
       <title><![CDATA[OpenAI and AWS expand partnership at re:Invent]]></title>
@@ -261,6 +342,15 @@
       <source url="https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/">TechCrunch - Anthropic</source>
     </item>
     <item>
+      <title><![CDATA[Evaluating agents entirely on the Hub]]></title>
+      <link>https://huggingface.co/blog/agent-evals-on-the-hub</link>
+      <guid>https://huggingface.co/blog/agent-evals-on-the-hub</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Open Source</category>
+      <description><![CDATA[]]></description>
+      <source url="https://huggingface.co/blog/agent-evals-on-the-hub">Hugging Face Blog</source>
+    </item>
+    <item>
       <title><![CDATA[Taking Trainium3 to the Track: Generating Videos with LTX-2.5]]></title>
       <link>https://huggingface.co/blog/video-trainium3</link>
       <guid>https://huggingface.co/blog/video-trainium3</guid>
@@ -367,96 +457,6 @@
       <category>Open Source</category>
       <description><![CDATA[]]></description>
       <source url="https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance">Hugging Face Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity]]></title>
-      <link>https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/</link>
-      <guid>https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/</guid>
-      <pubDate>Tue, 24 Nov 2026 13:07:53 +0000</pubDate>
-      <category>Gemini</category>
-      <description><![CDATA[Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.]]></description>
-      <source url="https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/">Google DeepMind Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[GPT-6 models demonstrate intrinsic protein-design capabilities]]></title>
-      <link>https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities</link>
-      <guid>https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities</guid>
-      <pubDate>Tue, 24 Nov 2026 13:00:00 GMT</pubDate>
-      <category>ChatGPT</category>
-      <description><![CDATA[GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.]]></description>
-      <source url="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities">OpenAI Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Searching for distant planets with Astra]]></title>
-      <link>https://openai.com/index/searching-for-distant-planets-with-astra</link>
-      <guid>https://openai.com/index/searching-for-distant-planets-with-astra</guid>
-      <pubDate>Tue, 24 Nov 2026 11:00:00 GMT</pubDate>
-      <category>ChatGPT</category>
-      <description><![CDATA[See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.]]></description>
-      <source url="https://openai.com/index/searching-for-distant-planets-with-astra">OpenAI Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[How Intentful uses dots to make more time for growth]]></title>
-      <link>https://openai.com/business/customer-stories/intentful-dots</link>
-      <guid>https://openai.com/business/customer-stories/intentful-dots</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <category>ChatGPT</category>
-      <description><![CDATA[Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.]]></description>
-      <source url="https://openai.com/business/customer-stories/intentful-dots">OpenAI Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[How iFood scales coding agents across 15,000 repositories]]></title>
-      <link>https://openai.com/business/customer-stories/ifood</link>
-      <guid>https://openai.com/business/customer-stories/ifood</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <category>ChatGPT</category>
-      <description><![CDATA[]]></description>
-      <source url="https://openai.com/business/customer-stories/ifood">OpenAI Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Clay helps sales teams win with Codex and ChatGPT]]></title>
-      <link>https://openai.com/business/customer-stories/clay-plugins-openai</link>
-      <guid>https://openai.com/business/customer-stories/clay-plugins-openai</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <category>ChatGPT</category>
-      <description><![CDATA[ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.]]></description>
-      <source url="https://openai.com/business/customer-stories/clay-plugins-openai">OpenAI Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes]]></title>
-      <link>https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/</link>
-      <guid>https://techcrunch.com/?p=3191583</guid>
-      <pubDate>Mon, 23 Nov 2026 22:05:50 +0000</pubDate>
-      <category>Claude</category>
-      <description><![CDATA[As AI-generated code piles up, Anthropic's new developer tools aim to eliminate another bottleneck by letting agents handle routine approvals.]]></description>
-      <source url="https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/">TechCrunch - Anthropic</source>
-    </item>
-    <item>
-      <title><![CDATA[OpenAI and Cisco introduce Shirudo]]></title>
-      <link>https://openai.com/index/introducing-shirudo</link>
-      <guid>https://openai.com/index/introducing-shirudo</guid>
-      <pubDate>Mon, 23 Nov 2026 21:20:00 GMT</pubDate>
-      <category>ChatGPT</category>
-      <description><![CDATA[OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.]]></description>
-      <source url="https://openai.com/index/introducing-shirudo">OpenAI Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[RoboTrack: Point tracking for real-world robotic manipulation]]></title>
-      <link>https://huggingface.co/blog/allenai/robotrack</link>
-      <guid>https://huggingface.co/blog/allenai/robotrack</guid>
-      <pubDate>Mon, 23 Nov 2026 17:20:37 GMT</pubDate>
-      <category>Open Source</category>
-      <description><![CDATA[]]></description>
-      <source url="https://huggingface.co/blog/allenai/robotrack">Hugging Face Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Finding faster quantum algorithms with agents and formal verification]]></title>
-      <link>https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/</link>
-      <guid>https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/</guid>
-      <pubDate>Mon, 23 Nov 2026 16:59:40 +0000</pubDate>
-      <category>Gemini</category>
-      <description><![CDATA[Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.]]></description>
-      <source url="https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/">Google DeepMind Blog</source>
     </item>
   </channel>
 </rss>

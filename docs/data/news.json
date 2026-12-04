@@ -1,5 +1,68 @@
 [
   {
+    "id": "https://openai.com/index/expanding-ai-access-california-government",
+    "title": "Expanding AI access for California’s public servants",
+    "link": "https://openai.com/index/expanding-ai-access-california-government",
+    "pubDate": "Fri, 04 Dec 2026 16:00:00 GMT",
+    "source": "OpenAI Blog",
+    "category": "ChatGPT",
+    "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+  },
+  {
+    "id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "pubDate": "Fri, 04 Dec 2026 15:30:06 GMT",
+    "source": "Hugging Face Blog",
+    "category": "Open Source",
+    "summary": ""
+  },
+  {
+    "id": "https://huggingface.co/blog/qwen4",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "link": "https://huggingface.co/blog/qwen4",
+    "pubDate": "Fri, 04 Dec 2026 00:00:00 GMT",
+    "source": "Hugging Face Blog",
+    "category": "Open Source",
+    "summary": ""
+  },
+  {
+    "id": "https://huggingface.co/blog/allenai/molmo3",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "link": "https://huggingface.co/blog/allenai/molmo3",
+    "pubDate": "Thu, 03 Dec 2026 15:55:32 GMT",
+    "source": "Hugging Face Blog",
+    "category": "Open Source",
+    "summary": ""
+  },
+  {
+    "id": "https://openai.com/business/customer-stories/intuit",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "link": "https://openai.com/business/customer-stories/intuit",
+    "pubDate": "Thu, 03 Dec 2026 14:00:00 GMT",
+    "source": "OpenAI Blog",
+    "category": "ChatGPT",
+    "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
+  },
+  {
+    "id": "https://openai.com/index/how-we-measure-alignment",
+    "title": "How we measure alignment",
+    "link": "https://openai.com/index/how-we-measure-alignment",
+    "pubDate": "Thu, 03 Dec 2026 12:00:00 GMT",
+    "source": "OpenAI Blog",
+    "category": "ChatGPT",
+    "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
+  },
+  {
+    "id": "https://openai.com/business/customer-stories/pillsbury",
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "link": "https://openai.com/business/customer-stories/pillsbury",
+    "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+    "source": "OpenAI Blog",
+    "category": "ChatGPT",
+    "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
+  },
+  {
     "id": "https://huggingface.co/blog/qvac/visionpsy2-blog",
     "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
     "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
@@ -126,6 +189,24 @@
     "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomo"
   },
   {
+    "id": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "pubDate": "Tue, 01 Dec 2026 17:01:46 +0000",
+    "source": "Google DeepMind Blog",
+    "category": "Gemini",
+    "summary": ""
+  },
+  {
+    "id": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "pubDate": "Tue, 01 Dec 2026 16:58:29 +0000",
+    "source": "Google DeepMind Blog",
+    "category": "Gemini",
+    "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
+  },
+  {
     "id": "https://openai.com/index/openai-aws-reinvent-2026",
     "title": "OpenAI and AWS expand partnership at re:Invent",
     "link": "https://openai.com/index/openai-aws-reinvent-2026",
@@ -250,6 +331,15 @@
     "source": "TechCrunch - Anthropic",
     "category": "Claude",
     "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+  },
+  {
+    "id": "https://huggingface.co/blog/agent-evals-on-the-hub",
+    "title": "Evaluating agents entirely on the Hub",
+    "link": "https://huggingface.co/blog/agent-evals-on-the-hub",
+    "pubDate": "Sat, 28 Nov 2026 00:00:00 GMT",
+    "source": "Hugging Face Blog",
+    "category": "Open Source",
+    "summary": ""
   },
   {
     "id": "https://huggingface.co/blog/video-trainium3",
@@ -646,6 +736,15 @@
     "source": "TechCrunch - Anthropic",
     "category": "Claude",
     "summary": "The long-awaited IPO reportedly values the company at $1.5 trillion on a fully diluted basis."
+  },
+  {
+    "id": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+    "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+    "link": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+    "pubDate": "Wed, 18 Nov 2026 21:35:43 +0000",
+    "source": "Google DeepMind Blog",
+    "category": "Gemini",
+    "summary": ""
   },
   {
     "id": "https://deepmind.google/blog/introducing-gemini-4-neon/",
@@ -1699,104 +1798,5 @@
     "source": "OpenAI Blog",
     "category": "ChatGPT",
     "summary": "OpenAI is raising Security Bug Bounty rewards and introducing report quality, loyalty, and priority campaign bonuses for independent security researchers."
-  },
-  {
-    "id": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
-    "title": "Preparing our next security sprint to harden OpenAI",
-    "link": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
-    "pubDate": "Mon, 02 Nov 2026 18:00:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "OpenAI is preparing its next internal security sprint with Cathedral Systems to test and strengthen its defenses using AI."
-  },
-  {
-    "id": "https://openai.com/index/scaling-git-at-openai",
-    "title": "Scaling Git at OpenAI",
-    "link": "https://openai.com/index/scaling-git-at-openai",
-    "pubDate": "Mon, 02 Nov 2026 15:30:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "How OpenAI built Pando, a Git-compatible backend designed for the scale of development that Codex makes possible."
-  },
-  {
-    "id": "https://openai.com/index/grid-protectors-program",
-    "title": "Introducing the Grid Protectors Program",
-    "link": "https://openai.com/index/grid-protectors-program",
-    "pubDate": "Mon, 02 Nov 2026 15:00:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "OpenAI’s Grid Protectors Program will work with utilities to help future compute campuses support grid reliability and protect consumer electricity costs."
-  },
-  {
-    "id": "https://openai.com/index/lifeval",
-    "title": "LifeVal",
-    "link": "https://openai.com/index/lifeval",
-    "pubDate": "Mon, 02 Nov 2026 09:00:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "Introducing LifeVal, a benchmark measuring how well AI helps people complete everyday tasks, from finding childcare to managing finances and government paperwork."
-  },
-  {
-    "id": "https://openai.com/index/qodo-codex-plugin",
-    "title": "Qodo builds context into AI code review with Codex",
-    "link": "https://openai.com/index/qodo-codex-plugin",
-    "pubDate": "Mon, 02 Nov 2026 00:00:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "Qodo brings company knowledge and coding standards into Codex, helping developers catch P0 issues across repositories before opening a pull request."
-  },
-  {
-    "id": "https://openai.com/index/dan-driscoll-joins-openai",
-    "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
-    "link": "https://openai.com/index/dan-driscoll-joins-openai",
-    "pubDate": "Mon, 02 Nov 2026 00:00:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "OpenAI appoints Dan Driscoll to advise on responsible AI for national security modernization, cyber resilience, and collaboration with U.S. allies."
-  },
-  {
-    "id": "https://techcrunch.com/?p=3184013",
-    "title": "Judge allows NAACP lawsuit over xAI data center pollution to move forward",
-    "link": "https://techcrunch.com/2026/10/31/judge-allows-naacp-lawsuit-over-xai-data-center-pollution-to-move-forward/",
-    "pubDate": "Sat, 31 Oct 2026 21:17:03 +0000",
-    "source": "TechCrunch - xAI",
-    "category": "Grok",
-    "summary": "An NAACP lawsuit accuses the SpaceX-owned AI company of violating the Clean Air Act."
-  },
-  {
-    "id": "https://techcrunch.com/?p=3183715",
-    "title": "Anthropic expected to receive high ‘junk’ rating from credit agencies following IPO, report says",
-    "link": "https://techcrunch.com/2026/10/30/anthropic-expected-to-receive-high-junk-rating-from-credit-agencies-following-ipo-report-says/",
-    "pubDate": "Fri, 30 Oct 2026 21:52:03 +0000",
-    "source": "TechCrunch - Anthropic",
-    "category": "Claude",
-    "summary": "The new report says the AI lab will likely qualify for a high junk rating."
-  },
-  {
-    "id": "https://huggingface.co/blog/nvidia/nemotron-halloween",
-    "title": "nemotron-halloween",
-    "link": "https://huggingface.co/blog/nvidia/nemotron-halloween",
-    "pubDate": "Fri, 30 Oct 2026 17:57:24 GMT",
-    "source": "Hugging Face Blog",
-    "category": "Open Source",
-    "summary": ""
-  },
-  {
-    "id": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
-    "title": "Speeding up planning decisions with AI",
-    "link": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
-    "pubDate": "Fri, 30 Oct 2026 14:18:30 +0000",
-    "source": "Google DeepMind Blog",
-    "category": "Gemini",
-    "summary": "Google DeepMind and UK government work together to reduce planning assessment times"
-  },
-  {
-    "id": "https://openai.com/index/helping-websites-express-ai-training-preferences",
-    "title": "Making it easier for websites to express AI training preferences",
-    "link": "https://openai.com/index/helping-websites-express-ai-training-preferences",
-    "pubDate": "Fri, 30 Oct 2026 09:30:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "OpenAI will honor a shared robots.txt signal to help website operators communicate their AI training preferences to participating providers."
   }
 ]
