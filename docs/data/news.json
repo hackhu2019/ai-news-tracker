@@ -1,5 +1,14 @@
 [
   {
+    "id": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "pubDate": "Sat, 05 Dec 2026 09:00:00 GMT",
+    "source": "OpenAI Blog",
+    "category": "ChatGPT",
+    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+  },
+  {
     "id": "https://openai.com/index/expanding-ai-access-california-government",
     "title": "Expanding AI access for California’s public servants",
     "link": "https://openai.com/index/expanding-ai-access-california-government",
@@ -1789,14 +1798,5 @@
     "source": "Hugging Face Blog",
     "category": "Open Source",
     "summary": ""
-  },
-  {
-    "id": "https://techcrunch.com/?p=3184332",
-    "title": "Anthropic warns that it’s very close to RSI capability, aka self-building AI",
-    "link": "https://techcrunch.com/2026/11/02/anthropic-warns-that-its-very-close-to-rsi-capability-aka-self-building-ai/",
-    "pubDate": "Mon, 02 Nov 2026 22:14:50 +0000",
-    "source": "TechCrunch - Anthropic",
-    "category": "Claude",
-    "summary": "RSI is the point at which AI grows so good at training itself that it spawns a dramatic acceleration of AI capabilities. To the AI doomers, RSI represents the cataclysm from which there is no return."
   }
 ]
