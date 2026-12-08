@@ -1,5 +1,14 @@
 [
   {
+    "id": "https://huggingface.co/blog/harness-adapters-for-all",
+    "title": "Harness Adapters for All, Now!",
+    "link": "https://huggingface.co/blog/harness-adapters-for-all",
+    "pubDate": "Mon, 07 Dec 2026 00:00:00 GMT",
+    "source": "Hugging Face Blog",
+    "category": "Open Source",
+    "summary": ""
+  },
+  {
     "id": "https://techcrunch.com/?p=3195735",
     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
     "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
@@ -1782,21 +1791,12 @@
     "summary": "Discover how Heimstaden uses OpenAI’s ChatGPT Enterprise and Codex to transform property management, cut costs, and empower employees across Europe."
   },
   {
-    "id": "https://huggingface.co/blog/cwe-bench",
-    "title": "CWE-bench v2: More coverage, quality, and transparency",
-    "link": "https://huggingface.co/blog/cwe-bench",
+    "id": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
+    "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
+    "link": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
     "pubDate": "Tue, 03 Nov 2026 00:00:00 GMT",
-    "source": "Hugging Face Blog",
-    "category": "Open Source",
-    "summary": ""
-  },
-  {
-    "id": "https://huggingface.co/blog/transformers-mic",
-    "title": "Transformers Model Integration Contracts",
-    "link": "https://huggingface.co/blog/transformers-mic",
-    "pubDate": "Tue, 03 Nov 2026 00:00:00 GMT",
-    "source": "Hugging Face Blog",
-    "category": "Open Source",
-    "summary": ""
+    "source": "OpenAI Blog",
+    "category": "ChatGPT",
+    "summary": "Jill Hazelbaker will join OpenAI as Chief Corporate Affairs Officer, leading the company’s global communications and corporate positioning."
   }
 ]
