@@ -1,5 +1,32 @@
 [
   {
+    "id": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "pubDate": "Tue, 08 Dec 2026 14:20:38 +0000",
+    "source": "Google DeepMind Blog",
+    "category": "Gemini",
+    "summary": ""
+  },
+  {
+    "id": "https://openai.com/index/millennium-expands-openai-access",
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "link": "https://openai.com/index/millennium-expands-openai-access",
+    "pubDate": "Tue, 08 Dec 2026 05:00:00 GMT",
+    "source": "OpenAI Blog",
+    "category": "ChatGPT",
+    "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
+  },
+  {
+    "id": "https://huggingface.co/blog/ssh-post-quantum",
+    "title": "Post-quantum SSH on the Hub",
+    "link": "https://huggingface.co/blog/ssh-post-quantum",
+    "pubDate": "Tue, 08 Dec 2026 00:00:00 GMT",
+    "source": "Hugging Face Blog",
+    "category": "Open Source",
+    "summary": ""
+  },
+  {
     "id": "https://huggingface.co/blog/harness-adapters-for-all",
     "title": "Harness Adapters for All, Now!",
     "link": "https://huggingface.co/blog/harness-adapters-for-all",
@@ -1771,32 +1798,5 @@
     "source": "OpenAI Blog",
     "category": "ChatGPT",
     "summary": "Discover how ChatGPT and Codex are helping engineers accelerate CAD, PCB design, simulation, and other workflows across the physical world."
-  },
-  {
-    "id": "https://openai.com/index/cisco-cyber",
-    "title": "How Cisco defends at machine speed with OpenAI",
-    "link": "https://openai.com/index/cisco-cyber",
-    "pubDate": "Tue, 03 Nov 2026 08:00:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "Cisco combines network intelligence with OpenAI models to strengthen enterprise security. Learn how it is building more adaptive defenses."
-  },
-  {
-    "id": "https://openai.com/index/heimstaden",
-    "title": "Heimstaden is changing residential real estate management with AI",
-    "link": "https://openai.com/index/heimstaden",
-    "pubDate": "Tue, 03 Nov 2026 08:00:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "Discover how Heimstaden uses OpenAI’s ChatGPT Enterprise and Codex to transform property management, cut costs, and empower employees across Europe."
-  },
-  {
-    "id": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
-    "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
-    "link": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
-    "pubDate": "Tue, 03 Nov 2026 00:00:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "Jill Hazelbaker will join OpenAI as Chief Corporate Affairs Officer, leading the company’s global communications and corporate positioning."
   }
 ]
