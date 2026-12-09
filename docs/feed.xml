@@ -5,9 +5,54 @@
     <link>https://hackhu2019.github.io/ai-news-tracker/</link>
     <description>聚合 Claude、ChatGPT、Gemini 等一流 AI 模型的最新动态</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 08 Dec 2026 20:06:21 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 19:14:53 GMT</lastBuildDate>
     <atom:link href="https://hackhu2019.github.io/ai-news-tracker/feed.xml" rel="self" type="application/rss+xml"/>
     
+    <item>
+      <title><![CDATA[What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)]]></title>
+      <link>https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</link>
+      <guid>https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</guid>
+      <pubDate>Wed, 09 Dec 2026 19:14:53 GMT</pubDate>
+      <category>Open Source</category>
+      <description><![CDATA[]]></description>
+      <source url="https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx">Hugging Face Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[Claude’s new explore page will let you find artifacts created by your colleagues]]></title>
+      <link>https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/</link>
+      <guid>https://techcrunch.com/?p=3197251</guid>
+      <pubDate>Wed, 09 Dec 2026 19:00:00 +0000</pubDate>
+      <category>Claude</category>
+      <description><![CDATA[Anthropic is also releasing a curated page of public artifacts.]]></description>
+      <source url="https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/">TechCrunch - Anthropic</source>
+    </item>
+    <item>
+      <title><![CDATA[Agents That Wake Up: How CUGA Listens, Acts and Reports Back]]></title>
+      <link>https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</link>
+      <guid>https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</guid>
+      <pubDate>Wed, 09 Dec 2026 17:04:49 GMT</pubDate>
+      <category>Open Source</category>
+      <description><![CDATA[]]></description>
+      <source url="https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up">Hugging Face Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[How Mazda and OpenAI are rethinking automotive design with Astra]]></title>
+      <link>https://openai.com/index/mazda-openai-automotive-design-astra</link>
+      <guid>https://openai.com/index/mazda-openai-automotive-design-astra</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <category>ChatGPT</category>
+      <description><![CDATA[Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.]]></description>
+      <source url="https://openai.com/index/mazda-openai-automotive-design-astra">OpenAI Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[Can Your Agent's Memory Find the Answer? Introducing recall-eval]]></title>
+      <link>https://huggingface.co/blog/recall-eval</link>
+      <guid>https://huggingface.co/blog/recall-eval</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Open Source</category>
+      <description><![CDATA[]]></description>
+      <source url="https://huggingface.co/blog/recall-eval">Hugging Face Blog</source>
+    </item>
     <item>
       <title><![CDATA[SPECTER3: Embeddings for scientific search and patent retrieval]]></title>
       <link>https://huggingface.co/blog/allenai/specter3</link>
@@ -412,51 +457,6 @@
       <category>ChatGPT</category>
       <description><![CDATA[OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.]]></description>
       <source url="https://openai.com/index/people-must-remain-in-control-of-the-future">OpenAI Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Smart Biz iT builds a cyber coach for small businesses with dots]]></title>
-      <link>https://openai.com/business/customer-stories/smart-biz-it-dots</link>
-      <guid>https://openai.com/business/customer-stories/smart-biz-it-dots</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <category>ChatGPT</category>
-      <description><![CDATA[Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.]]></description>
-      <source url="https://openai.com/business/customer-stories/smart-biz-it-dots">OpenAI Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Whatever you do with AI, don’t use it to secretly record your dates]]></title>
-      <link>https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/</link>
-      <guid>https://techcrunch.com/?p=3192903</guid>
-      <pubDate>Sun, 29 Nov 2026 21:29:31 +0000</pubDate>
-      <category>Claude</category>
-      <description><![CDATA[A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.]]></description>
-      <source url="https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/">TechCrunch - Anthropic</source>
-    </item>
-    <item>
-      <title><![CDATA[Anthropic denies that Claude is ‘trained to sabotage work’]]></title>
-      <link>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</link>
-      <guid>https://techcrunch.com/?p=3192857</guid>
-      <pubDate>Sat, 28 Nov 2026 20:45:00 +0000</pubDate>
-      <category>Claude</category>
-      <description><![CDATA[Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.]]></description>
-      <source url="https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/">TechCrunch - Anthropic</source>
-    </item>
-    <item>
-      <title><![CDATA[Evaluating agents entirely on the Hub]]></title>
-      <link>https://huggingface.co/blog/agent-evals-on-the-hub</link>
-      <guid>https://huggingface.co/blog/agent-evals-on-the-hub</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Open Source</category>
-      <description><![CDATA[]]></description>
-      <source url="https://huggingface.co/blog/agent-evals-on-the-hub">Hugging Face Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Taking Trainium3 to the Track: Generating Videos with LTX-2.5]]></title>
-      <link>https://huggingface.co/blog/video-trainium3</link>
-      <guid>https://huggingface.co/blog/video-trainium3</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Open Source</category>
-      <description><![CDATA[]]></description>
-      <source url="https://huggingface.co/blog/video-trainium3">Hugging Face Blog</source>
     </item>
   </channel>
 </rss>
