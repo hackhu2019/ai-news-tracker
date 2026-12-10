@@ -1,5 +1,14 @@
 [
   {
+    "id": "https://huggingface.co/blog/qvac/transcribepsy2",
+    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+    "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+    "pubDate": "Thu, 10 Dec 2026 09:18:08 GMT",
+    "source": "Hugging Face Blog",
+    "category": "Open Source",
+    "summary": ""
+  },
+  {
     "id": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
     "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
     "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
@@ -18,6 +27,15 @@
     "summary": "Anthropic is also releasing a curated page of public artifacts."
   },
   {
+    "id": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "pubDate": "Wed, 09 Dec 2026 18:00:00 GMT",
+    "source": "OpenAI Blog",
+    "category": "ChatGPT",
+    "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
+  },
+  {
     "id": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
     "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
     "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
@@ -34,6 +52,15 @@
     "source": "OpenAI Blog",
     "category": "ChatGPT",
     "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+  },
+  {
+    "id": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "title": "How much water and electricity does AI use?",
+    "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "pubDate": "Wed, 09 Dec 2026 09:00:00 GMT",
+    "source": "OpenAI Blog",
+    "category": "ChatGPT",
+    "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
   },
   {
     "id": "https://huggingface.co/blog/recall-eval",
@@ -1771,32 +1798,5 @@
     "source": "Hugging Face Blog",
     "category": "Open Source",
     "summary": ""
-  },
-  {
-    "id": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
-    "title": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
-    "link": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
-    "pubDate": "Wed, 04 Nov 2026 17:50:10 GMT",
-    "source": "Hugging Face Blog",
-    "category": "Open Source",
-    "summary": ""
-  },
-  {
-    "id": "https://openai.com/index/openai-to-acquire-pierre",
-    "title": "OpenAI to acquire Pierre Computer Company, Inc.",
-    "link": "https://openai.com/index/openai-to-acquire-pierre",
-    "pubDate": "Wed, 04 Nov 2026 14:30:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "OpenAI will acquire Pierre Computer Company, expanding Codex’s tools for building, understanding, and reviewing code."
-  },
-  {
-    "id": "https://openai.com/index/a-thousand-fewer-paths-to-root",
-    "title": "A thousand fewer paths to root",
-    "link": "https://openai.com/index/a-thousand-fewer-paths-to-root",
-    "pubDate": "Wed, 04 Nov 2026 08:00:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "OpenAI built an autonomous pipeline that found, validated, and generated patches for 948 local privilege-escalation vulnerabilities in the Linux kernel."
   }
 ]
