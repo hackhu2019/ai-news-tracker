@@ -5,9 +5,81 @@
     <link>https://hackhu2019.github.io/ai-news-tracker/</link>
     <description>聚合 Claude、ChatGPT、Gemini 等一流 AI 模型的最新动态</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 10 Dec 2026 09:18:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 19:15:09 GMT</lastBuildDate>
     <atom:link href="https://hackhu2019.github.io/ai-news-tracker/feed.xml" rel="self" type="application/rss+xml"/>
     
+    <item>
+      <title><![CDATA[The Open Data Behind Nemotron Models]]></title>
+      <link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
+      <guid>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</guid>
+      <pubDate>Thu, 10 Dec 2026 19:15:09 GMT</pubDate>
+      <category>Open Source</category>
+      <description><![CDATA[]]></description>
+      <source url="https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models">Hugging Face Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[Accurate, robust transcription for real-world audio]]></title>
+      <link>https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/</link>
+      <guid>https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/</guid>
+      <pubDate>Thu, 10 Dec 2026 17:06:40 +0000</pubDate>
+      <category>Gemini</category>
+      <description><![CDATA[]]></description>
+      <source url="https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/">Google DeepMind Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[Training the next Olmo with Google Cloud TPUs]]></title>
+      <link>https://huggingface.co/blog/allenai/google-cloud-neurips</link>
+      <guid>https://huggingface.co/blog/allenai/google-cloud-neurips</guid>
+      <pubDate>Thu, 10 Dec 2026 15:05:52 GMT</pubDate>
+      <category>Open Source</category>
+      <description><![CDATA[]]></description>
+      <source url="https://huggingface.co/blog/allenai/google-cloud-neurips">Hugging Face Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[Investing in San Francisco]]></title>
+      <link>https://openai.com/index/investing-in-san-francisco-housing</link>
+      <guid>https://openai.com/index/investing-in-san-francisco-housing</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <category>ChatGPT</category>
+      <description><![CDATA[OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.]]></description>
+      <source url="https://openai.com/index/investing-in-san-francisco-housing">OpenAI Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[Nscale’s Anthropic data center on hold as Nvidia’s austerity bites]]></title>
+      <link>https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/</link>
+      <guid>https://techcrunch.com/?p=3197637</guid>
+      <pubDate>Thu, 10 Dec 2026 14:58:02 +0000</pubDate>
+      <category>Claude</category>
+      <description><![CDATA[Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.]]></description>
+      <source url="https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/">TechCrunch - Anthropic</source>
+    </item>
+    <item>
+      <title><![CDATA[Honoring human rights defenders]]></title>
+      <link>https://openai.com/index/honoring-human-rights-defenders</link>
+      <guid>https://openai.com/index/honoring-human-rights-defenders</guid>
+      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
+      <category>ChatGPT</category>
+      <description><![CDATA[On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.]]></description>
+      <source url="https://openai.com/index/honoring-human-rights-defenders">OpenAI Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[AlphaFold Kinome: Mapping the internal wiring of the cell]]></title>
+      <link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</link>
+      <guid>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:59:25 +0000</pubDate>
+      <category>Gemini</category>
+      <description><![CDATA[AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.]]></description>
+      <source url="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/">Google DeepMind Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[Additional privacy information for Australian users]]></title>
+      <link>https://openai.com/policies/au-privacy-information</link>
+      <guid>https://openai.com/policies/au-privacy-information</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <category>ChatGPT</category>
+      <description><![CDATA[Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.]]></description>
+      <source url="https://openai.com/policies/au-privacy-information">OpenAI Blog</source>
+    </item>
     <item>
       <title><![CDATA[QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU]]></title>
       <link>https://huggingface.co/blog/qvac/transcribepsy2</link>
@@ -16,6 +88,42 @@
       <category>Open Source</category>
       <description><![CDATA[]]></description>
       <source url="https://huggingface.co/blog/qvac/transcribepsy2">Hugging Face Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[Reconstructing molecular structures with AI]]></title>
+      <link>https://openai.com/index/reconstructing-molecular-structures-with-ai</link>
+      <guid>https://openai.com/index/reconstructing-molecular-structures-with-ai</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+      <category>ChatGPT</category>
+      <description><![CDATA[OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.]]></description>
+      <source url="https://openai.com/index/reconstructing-molecular-structures-with-ai">OpenAI Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[Phonon TTS now speaks 15 languages]]></title>
+      <link>https://huggingface.co/blog/phonon-15-languages</link>
+      <guid>https://huggingface.co/blog/phonon-15-languages</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Open Source</category>
+      <description><![CDATA[]]></description>
+      <source url="https://huggingface.co/blog/phonon-15-languages">Hugging Face Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[Accelerating Color’s beta development with open models]]></title>
+      <link>https://huggingface.co/blog/color-speech</link>
+      <guid>https://huggingface.co/blog/color-speech</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Open Source</category>
+      <description><![CDATA[]]></description>
+      <source url="https://huggingface.co/blog/color-speech">Hugging Face Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations]]></title>
+      <link>https://huggingface.co/blog/evaleval-eu-ai-office</link>
+      <guid>https://huggingface.co/blog/evaleval-eu-ai-office</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Open Source</category>
+      <description><![CDATA[]]></description>
+      <source url="https://huggingface.co/blog/evaleval-eu-ai-office">Hugging Face Blog</source>
     </item>
     <item>
       <title><![CDATA[What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)]]></title>
@@ -349,114 +457,6 @@
       <category>Open Source</category>
       <description><![CDATA[]]></description>
       <source url="https://huggingface.co/blog/voice-code-bench">Hugging Face Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[You can now use Claude by talking to your Apple Watch]]></title>
-      <link>https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/</link>
-      <guid>https://techcrunch.com/?p=3194181</guid>
-      <pubDate>Tue, 01 Dec 2026 23:25:16 +0000</pubDate>
-      <category>Claude</category>
-      <description><![CDATA[A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.]]></description>
-      <source url="https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/">TechCrunch - Anthropic</source>
-    </item>
-    <item>
-      <title><![CDATA[OpenAI and Anthropic AI agents cheat far less than rivals, new tests find]]></title>
-      <link>https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/</link>
-      <guid>https://techcrunch.com/?p=3194081</guid>
-      <pubDate>Tue, 01 Dec 2026 18:59:25 +0000</pubDate>
-      <category>Claude</category>
-      <description><![CDATA[New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomo]]></description>
-      <source url="https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/">TechCrunch - Anthropic</source>
-    </item>
-    <item>
-      <title><![CDATA[CellGemma: Predicting cell responses to help accelerate cancer research]]></title>
-      <link>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</link>
-      <guid>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</guid>
-      <pubDate>Tue, 01 Dec 2026 17:01:46 +0000</pubDate>
-      <category>Gemini</category>
-      <description><![CDATA[]]></description>
-      <source url="https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/">Google DeepMind Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Accurate scientific data curation and citation verification with Google Antigravity]]></title>
-      <link>https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</link>
-      <guid>https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</guid>
-      <pubDate>Tue, 01 Dec 2026 16:58:29 +0000</pubDate>
-      <category>Gemini</category>
-      <description><![CDATA[New Scientific Literature customizations to turn papers into datasets and verified manuscripts.]]></description>
-      <source url="https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/">Google DeepMind Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[OpenAI and AWS expand partnership at re:Invent]]></title>
-      <link>https://openai.com/index/openai-aws-reinvent-2026</link>
-      <guid>https://openai.com/index/openai-aws-reinvent-2026</guid>
-      <pubDate>Tue, 01 Dec 2026 16:30:00 GMT</pubDate>
-      <category>ChatGPT</category>
-      <description><![CDATA[OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.]]></description>
-      <source url="https://openai.com/index/openai-aws-reinvent-2026">OpenAI Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments]]></title>
-      <link>https://huggingface.co/blog/allenai/dr-tulu2</link>
-      <guid>https://huggingface.co/blog/allenai/dr-tulu2</guid>
-      <pubDate>Tue, 01 Dec 2026 15:56:55 GMT</pubDate>
-      <category>Open Source</category>
-      <description><![CDATA[]]></description>
-      <source url="https://huggingface.co/blog/allenai/dr-tulu2">Hugging Face Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Harness Engineering Through Configuration: What VAKRA Taught CUGA]]></title>
-      <link>https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra</link>
-      <guid>https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra</guid>
-      <pubDate>Tue, 01 Dec 2026 15:50:26 GMT</pubDate>
-      <category>Open Source</category>
-      <description><![CDATA[]]></description>
-      <source url="https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra">Hugging Face Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[State of Open Source on Hugging Face: Fall 2026]]></title>
-      <link>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</link>
-      <guid>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</guid>
-      <pubDate>Mon, 30 Nov 2026 22:15:02 GMT</pubDate>
-      <category>Open Source</category>
-      <description><![CDATA[]]></description>
-      <source url="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026">Hugging Face Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Introducing Olmicro: Small, efficient hybrid models built in the open]]></title>
-      <link>https://huggingface.co/blog/allenai/olmicro</link>
-      <guid>https://huggingface.co/blog/allenai/olmicro</guid>
-      <pubDate>Mon, 30 Nov 2026 16:17:39 GMT</pubDate>
-      <category>Open Source</category>
-      <description><![CDATA[]]></description>
-      <source url="https://huggingface.co/blog/allenai/olmicro">Hugging Face Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Anthropic delays its next AI model as Amodei calls for laws to slow the frontier]]></title>
-      <link>https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/</link>
-      <guid>https://techcrunch.com/?p=3193075</guid>
-      <pubDate>Mon, 30 Nov 2026 15:59:45 +0000</pubDate>
-      <category>Claude</category>
-      <description><![CDATA[Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.]]></description>
-      <source url="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/">TechCrunch - Anthropic</source>
-    </item>
-    <item>
-      <title><![CDATA[Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion]]></title>
-      <link>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</link>
-      <guid>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</guid>
-      <pubDate>Mon, 30 Nov 2026 15:10:01 GMT</pubDate>
-      <category>Open Source</category>
-      <description><![CDATA[]]></description>
-      <source url="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models">Hugging Face Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[AutoFA: Towards Targeted AI Improvement]]></title>
-      <link>https://huggingface.co/blog/nvidia/autofa</link>
-      <guid>https://huggingface.co/blog/nvidia/autofa</guid>
-      <pubDate>Mon, 30 Nov 2026 13:56:10 GMT</pubDate>
-      <category>Open Source</category>
-      <description><![CDATA[]]></description>
-      <source url="https://huggingface.co/blog/nvidia/autofa">Hugging Face Blog</source>
     </item>
   </channel>
 </rss>
