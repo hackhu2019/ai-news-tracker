@@ -1,5 +1,14 @@
 [
   {
+    "id": "https://techcrunch.com/?p=3198240",
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "pubDate": "Sat, 12 Dec 2026 18:00:00 +0000",
+    "source": "TechCrunch - Anthropic",
+    "category": "Claude",
+    "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure A"
+  },
+  {
     "id": "https://techcrunch.com/?p=3198112",
     "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
     "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
@@ -1789,14 +1798,5 @@
     "source": "OpenAI Blog",
     "category": "ChatGPT",
     "summary": "CodeRabbit uses OpenAI models to govern and trust AI-generated code and Codex to ship 20 times more software with the same engineering team."
-  },
-  {
-    "id": "https://openai.com/index/kuken",
-    "title": "Kuken Industries searches 70 years of drawings in minutes",
-    "link": "https://openai.com/index/kuken",
-    "pubDate": "Mon, 09 Nov 2026 08:00:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "Kuken Industries uses the OpenAI API to search 70 years of cooling tower drawings. Engineers can find the drawing for a repair in 4.5 minutes, down from nearly an hour."
   }
 ]
