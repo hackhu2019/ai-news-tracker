@@ -1,5 +1,59 @@
 [
   {
+    "id": "https://techcrunch.com/?p=3198112",
+    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+    "pubDate": "Fri, 11 Dec 2026 20:57:05 +0000",
+    "source": "TechCrunch - xAI",
+    "category": "Grok",
+    "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
+  },
+  {
+    "id": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "title": "Introducing GPT‑6.3 Astra",
+    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "pubDate": "Fri, 11 Dec 2026 19:00:00 GMT",
+    "source": "OpenAI Blog",
+    "category": "ChatGPT",
+    "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+  },
+  {
+    "id": "https://techcrunch.com/?p=3198033",
+    "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+    "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+    "pubDate": "Fri, 11 Dec 2026 18:35:40 +0000",
+    "source": "TechCrunch - Anthropic",
+    "category": "Claude",
+    "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders."
+  },
+  {
+    "id": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "pubDate": "Fri, 11 Dec 2026 00:00:00 GMT",
+    "source": "OpenAI Blog",
+    "category": "ChatGPT",
+    "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
+  },
+  {
+    "id": "https://huggingface.co/blog/training-swarms-part-2",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "link": "https://huggingface.co/blog/training-swarms-part-2",
+    "pubDate": "Fri, 11 Dec 2026 00:00:00 GMT",
+    "source": "Hugging Face Blog",
+    "category": "Open Source",
+    "summary": ""
+  },
+  {
+    "id": "https://huggingface.co/blog/hf-s3ream",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "link": "https://huggingface.co/blog/hf-s3ream",
+    "pubDate": "Fri, 11 Dec 2026 00:00:00 GMT",
+    "source": "Hugging Face Blog",
+    "category": "Open Source",
+    "summary": ""
+  },
+  {
     "id": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
     "title": "The Open Data Behind Nemotron Models",
     "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
@@ -1744,59 +1798,5 @@
     "source": "OpenAI Blog",
     "category": "ChatGPT",
     "summary": "Kuken Industries uses the OpenAI API to search 70 years of cooling tower drawings. Engineers can find the drawing for a repair in 4.5 minutes, down from nearly an hour."
-  },
-  {
-    "id": "https://openai.com/ads/customers/vistaprint",
-    "title": "How VistaPrint helps small businesses get the word out",
-    "link": "https://openai.com/ads/customers/vistaprint",
-    "pubDate": "Mon, 09 Nov 2026 00:00:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "Small business owners preparing for a launch or an event often know what they want to accomplish before they know what to print. VistaPrint uses ChatGPT Ads to show how products like signs and branded"
-  },
-  {
-    "id": "https://techcrunch.com/?p=3186034",
-    "title": "OpenAI reportedly raises an additional $11 billion at a $1.25 trillion valuation",
-    "link": "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/",
-    "pubDate": "Fri, 06 Nov 2026 22:53:46 +0000",
-    "source": "TechCrunch - Anthropic",
-    "category": "Claude",
-    "summary": "OpenAI has reportedly raised an additional $11 billion as part of a funding round that hasn't closed yet but is expected to in the coming weeks."
-  },
-  {
-    "id": "https://techcrunch.com/?p=3185848",
-    "title": "Ramp data shows AI spending stalling just as Anthropic nears its IPO",
-    "link": "https://techcrunch.com/2026/11/06/ramp-data-shows-ai-spending-stalling-just-as-anthropic-nears-its-ipo/",
-    "pubDate": "Fri, 06 Nov 2026 15:54:47 +0000",
-    "source": "TechCrunch - Anthropic",
-    "category": "Claude",
-    "summary": "AI usage keeps climbing, but spending has stalled. Price cuts and smarter cost controls among the biggest spenders could challenge investor assumptions about AI hypergrowth."
-  },
-  {
-    "id": "https://huggingface.co/blog/allenai/toyblocks",
-    "title": "ToyBlocks: A controlled world for robot learning and evaluation",
-    "link": "https://huggingface.co/blog/allenai/toyblocks",
-    "pubDate": "Fri, 06 Nov 2026 14:00:48 GMT",
-    "source": "Hugging Face Blog",
-    "category": "Open Source",
-    "summary": ""
-  },
-  {
-    "id": "https://openai.com/index/partnering-with-hacktron",
-    "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
-    "link": "https://openai.com/index/partnering-with-hacktron",
-    "pubDate": "Fri, 06 Nov 2026 08:00:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "OpenAI is partnering with Hacktron to find vulnerabilities, test connections with third-party services, and strengthen defenses with frontier AI."
-  },
-  {
-    "id": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-    "title": "Measuring how AI agents handle everyday wet-lab science",
-    "link": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-    "pubDate": "Fri, 06 Nov 2026 00:00:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science."
   }
 ]

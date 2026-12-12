@@ -5,9 +5,63 @@
     <link>https://hackhu2019.github.io/ai-news-tracker/</link>
     <description>聚合 Claude、ChatGPT、Gemini 等一流 AI 模型的最新动态</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 10 Dec 2026 19:15:09 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 20:57:05 +0000</lastBuildDate>
     <atom:link href="https://hackhu2019.github.io/ai-news-tracker/feed.xml" rel="self" type="application/rss+xml"/>
     
+    <item>
+      <title><![CDATA[SpaceX is building a 64-foot wall around its data center. Will it stop complaints?]]></title>
+      <link>https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/</link>
+      <guid>https://techcrunch.com/?p=3198112</guid>
+      <pubDate>Fri, 11 Dec 2026 20:57:05 +0000</pubDate>
+      <category>Grok</category>
+      <description><![CDATA[SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?]]></description>
+      <source url="https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/">TechCrunch - xAI</source>
+    </item>
+    <item>
+      <title><![CDATA[Introducing GPT‑6.3 Astra]]></title>
+      <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
+      <guid>https://openai.com/index/introducing-gpt-6-3-astra</guid>
+      <pubDate>Fri, 11 Dec 2026 19:00:00 GMT</pubDate>
+      <category>ChatGPT</category>
+      <description><![CDATA[We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.]]></description>
+      <source url="https://openai.com/index/introducing-gpt-6-3-astra">OpenAI Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[Anthropic co-founder Tom Brown is giving kids a piece of the AI boom]]></title>
+      <link>https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/</link>
+      <guid>https://techcrunch.com/?p=3198033</guid>
+      <pubDate>Fri, 11 Dec 2026 18:35:40 +0000</pubDate>
+      <category>Claude</category>
+      <description><![CDATA[Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.]]></description>
+      <source url="https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/">TechCrunch - Anthropic</source>
+    </item>
+    <item>
+      <title><![CDATA[How Mozilla used GPT-6 Cyber to find 146 Firefox bugs]]></title>
+      <link>https://openai.com/business/customer-stories/mozilla-firefox-security</link>
+      <guid>https://openai.com/business/customer-stories/mozilla-firefox-security</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <category>ChatGPT</category>
+      <description><![CDATA[Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.]]></description>
+      <source url="https://openai.com/business/customer-stories/mozilla-firefox-security">OpenAI Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?]]></title>
+      <link>https://huggingface.co/blog/training-swarms-part-2</link>
+      <guid>https://huggingface.co/blog/training-swarms-part-2</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Open Source</category>
+      <description><![CDATA[]]></description>
+      <source url="https://huggingface.co/blog/training-swarms-part-2">Hugging Face Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets]]></title>
+      <link>https://huggingface.co/blog/hf-s3ream</link>
+      <guid>https://huggingface.co/blog/hf-s3ream</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Open Source</category>
+      <description><![CDATA[]]></description>
+      <source url="https://huggingface.co/blog/hf-s3ream">Hugging Face Blog</source>
+    </item>
     <item>
       <title><![CDATA[The Open Data Behind Nemotron Models]]></title>
       <link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
@@ -403,60 +457,6 @@
       <category>Claude</category>
       <description><![CDATA[By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.]]></description>
       <source url="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/">TechCrunch - Anthropic</source>
-    </item>
-    <item>
-      <title><![CDATA[Joint statement on transition to post-quantum cryptography]]></title>
-      <link>https://openai.com/index/joint-statement-post-quantum-cryptography</link>
-      <guid>https://openai.com/index/joint-statement-post-quantum-cryptography</guid>
-      <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
-      <category>ChatGPT</category>
-      <description><![CDATA[Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.]]></description>
-      <source url="https://openai.com/index/joint-statement-post-quantum-cryptography">OpenAI Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots]]></title>
-      <link>https://openai.com/index/expanding-our-salesforce-partnership</link>
-      <guid>https://openai.com/index/expanding-our-salesforce-partnership</guid>
-      <pubDate>Wed, 02 Dec 2026 01:05:00 GMT</pubDate>
-      <category>ChatGPT</category>
-      <description><![CDATA[OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.]]></description>
-      <source url="https://openai.com/index/expanding-our-salesforce-partnership">OpenAI Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[How GoDaddy brings OpenAI Daybreak into everyday security work]]></title>
-      <link>https://openai.com/business/customer-stories/godaddy</link>
-      <guid>https://openai.com/business/customer-stories/godaddy</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <category>ChatGPT</category>
-      <description><![CDATA[GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.]]></description>
-      <source url="https://openai.com/business/customer-stories/godaddy">OpenAI Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Momentic builds software tests that adapt as products change]]></title>
-      <link>https://openai.com/business/customer-stories/momentic</link>
-      <guid>https://openai.com/business/customer-stories/momentic</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <category>ChatGPT</category>
-      <description><![CDATA[Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.]]></description>
-      <source url="https://openai.com/business/customer-stories/momentic">OpenAI Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Bringing dots to more people in ChatGPT]]></title>
-      <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
-      <guid>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <category>ChatGPT</category>
-      <description><![CDATA[Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.]]></description>
-      <source url="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt">OpenAI Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Voice Code Bench joins the Open ASR Leaderboard]]></title>
-      <link>https://huggingface.co/blog/voice-code-bench</link>
-      <guid>https://huggingface.co/blog/voice-code-bench</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Open Source</category>
-      <description><![CDATA[]]></description>
-      <source url="https://huggingface.co/blog/voice-code-bench">Hugging Face Blog</source>
     </item>
   </channel>
 </rss>
