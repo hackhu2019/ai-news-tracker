@@ -5,9 +5,18 @@
     <link>https://hackhu2019.github.io/ai-news-tracker/</link>
     <description>聚合 Claude、ChatGPT、Gemini 等一流 AI 模型的最新动态</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 12 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 19:33:17 +0000</lastBuildDate>
     <atom:link href="https://hackhu2019.github.io/ai-news-tracker/feed.xml" rel="self" type="application/rss+xml"/>
     
+    <item>
+      <title><![CDATA[Claude users’ biggest request is AI safety]]></title>
+      <link>https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/</link>
+      <guid>https://techcrunch.com/?p=3198302</guid>
+      <pubDate>Sun, 13 Dec 2026 19:33:17 +0000</pubDate>
+      <category>Claude</category>
+      <description><![CDATA[Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.]]></description>
+      <source url="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/">TechCrunch - Anthropic</source>
+    </item>
     <item>
       <title><![CDATA[Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers]]></title>
       <link>https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/</link>
@@ -43,6 +52,15 @@
       <category>Claude</category>
       <description><![CDATA[Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.]]></description>
       <source url="https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/">TechCrunch - Anthropic</source>
+    </item>
+    <item>
+      <title><![CDATA[Easing power grid congestion]]></title>
+      <link>https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</link>
+      <guid>https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</guid>
+      <pubDate>Fri, 11 Dec 2026 14:59:34 +0000</pubDate>
+      <category>Gemini</category>
+      <description><![CDATA[CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.]]></description>
+      <source url="https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/">Google DeepMind Blog</source>
     </item>
     <item>
       <title><![CDATA[How Mozilla used GPT-6 Cyber to find 146 Firefox bugs]]></title>
@@ -439,24 +457,6 @@
       <category>ChatGPT</category>
       <description><![CDATA[The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.]]></description>
       <source url="https://openai.com/business/customer-stories/leave-a-nest">OpenAI Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning]]></title>
-      <link>https://huggingface.co/blog/allenai/molmoweb2</link>
-      <guid>https://huggingface.co/blog/allenai/molmoweb2</guid>
-      <pubDate>Wed, 02 Dec 2026 15:59:23 GMT</pubDate>
-      <category>Open Source</category>
-      <description><![CDATA[]]></description>
-      <source url="https://huggingface.co/blog/allenai/molmoweb2">Hugging Face Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[EVA-Bench Goes Multilingual: What English Scores Don't Tell You]]></title>
-      <link>https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</link>
-      <guid>https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</guid>
-      <pubDate>Wed, 02 Dec 2026 15:06:47 GMT</pubDate>
-      <category>Open Source</category>
-      <description><![CDATA[]]></description>
-      <source url="https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual">Hugging Face Blog</source>
     </item>
   </channel>
 </rss>

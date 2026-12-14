@@ -1,5 +1,14 @@
 [
   {
+    "id": "https://techcrunch.com/?p=3198302",
+    "title": "Claude users’ biggest request is AI safety",
+    "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "pubDate": "Sun, 13 Dec 2026 19:33:17 +0000",
+    "source": "TechCrunch - Anthropic",
+    "category": "Claude",
+    "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+  },
+  {
     "id": "https://techcrunch.com/?p=3198240",
     "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
     "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
@@ -34,6 +43,15 @@
     "source": "TechCrunch - Anthropic",
     "category": "Claude",
     "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders."
+  },
+  {
+    "id": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "title": "Easing power grid congestion",
+    "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "pubDate": "Fri, 11 Dec 2026 14:59:34 +0000",
+    "source": "Google DeepMind Blog",
+    "category": "Gemini",
+    "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
   },
   {
     "id": "https://openai.com/business/customer-stories/mozilla-firefox-security",
@@ -1780,23 +1798,5 @@
     "source": "OpenAI Blog",
     "category": "ChatGPT",
     "summary": "Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise."
-  },
-  {
-    "id": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
-    "title": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
-    "link": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
-    "pubDate": "Mon, 09 Nov 2026 12:34:29 GMT",
-    "source": "Hugging Face Blog",
-    "category": "Open Source",
-    "summary": ""
-  },
-  {
-    "id": "https://openai.com/index/kuken",
-    "title": "Kuken Industries searches 70 years of drawings in minutes",
-    "link": "https://openai.com/index/kuken",
-    "pubDate": "Mon, 09 Nov 2026 08:00:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "Kuken Industries uses the OpenAI API to search 70 years of cooling tower drawings. Engineers can find the drawing for a repair in 4.5 minutes, down from nearly an hour."
   }
 ]
