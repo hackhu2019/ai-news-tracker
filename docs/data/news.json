@@ -1,5 +1,68 @@
 [
   {
+    "id": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "pubDate": "Mon, 14 Dec 2026 21:49:44 GMT",
+    "source": "Hugging Face Blog",
+    "category": "Open Source",
+    "summary": ""
+  },
+  {
+    "id": "https://openai.com/index/norad-tracks-santa-2026",
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "link": "https://openai.com/index/norad-tracks-santa-2026",
+    "pubDate": "Mon, 14 Dec 2026 20:00:00 GMT",
+    "source": "OpenAI Blog",
+    "category": "ChatGPT",
+    "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
+  },
+  {
+    "id": "https://openai.com/index/meet-skydive",
+    "title": "Meet Skydive",
+    "link": "https://openai.com/index/meet-skydive",
+    "pubDate": "Mon, 14 Dec 2026 18:00:00 GMT",
+    "source": "OpenAI Blog",
+    "category": "ChatGPT",
+    "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+  },
+  {
+    "id": "https://openai.com/index/is-insurance-the-answer",
+    "title": "Is insurance the answer?",
+    "link": "https://openai.com/index/is-insurance-the-answer",
+    "pubDate": "Mon, 14 Dec 2026 18:00:00 GMT",
+    "source": "OpenAI Blog",
+    "category": "ChatGPT",
+    "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
+  },
+  {
+    "id": "https://openai.com/index/preserving-human-understanding",
+    "title": "Preserving human understanding in the age of superintelligence",
+    "link": "https://openai.com/index/preserving-human-understanding",
+    "pubDate": "Mon, 14 Dec 2026 12:00:00 GMT",
+    "source": "OpenAI Blog",
+    "category": "ChatGPT",
+    "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
+  },
+  {
+    "id": "https://openai.com/business/customer-stories/mixi-codex",
+    "title": "How teams across MIXI build software with Codex",
+    "link": "https://openai.com/business/customer-stories/mixi-codex",
+    "pubDate": "Mon, 14 Dec 2026 00:00:00 GMT",
+    "source": "OpenAI Blog",
+    "category": "ChatGPT",
+    "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week."
+  },
+  {
+    "id": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "pubDate": "Mon, 14 Dec 2026 00:00:00 GMT",
+    "source": "OpenAI Blog",
+    "category": "ChatGPT",
+    "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
+  },
+  {
     "id": "https://techcrunch.com/?p=3198302",
     "title": "Claude users’ biggest request is AI safety",
     "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
@@ -1735,68 +1798,5 @@
     "source": "Hugging Face Blog",
     "category": "Open Source",
     "summary": ""
-  },
-  {
-    "id": "https://huggingface.co/blog/decision",
-    "title": "Decision Models in Hugging Face",
-    "link": "https://huggingface.co/blog/decision",
-    "pubDate": "Tue, 10 Nov 2026 00:00:00 GMT",
-    "source": "Hugging Face Blog",
-    "category": "Open Source",
-    "summary": ""
-  },
-  {
-    "id": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-    "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-    "link": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-    "pubDate": "Mon, 09 Nov 2026 19:51:47 +0000",
-    "source": "Google DeepMind Blog",
-    "category": "Gemini",
-    "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety"
-  },
-  {
-    "id": "https://techcrunch.com/?p=3186369",
-    "title": "Anthropic releases new Mythos and Fable models amid RSI concerns",
-    "link": "https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/",
-    "pubDate": "Mon, 09 Nov 2026 19:24:51 +0000",
-    "source": "TechCrunch - Anthropic",
-    "category": "Claude",
-    "summary": "Anthropic says the new models \"show improvements in areas like coding, reasoning, and vision,\" as well as in communicating more clearly with users."
-  },
-  {
-    "id": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-    "title": "ChatGPT Enterprise now available in AWS Marketplace",
-    "link": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-    "pubDate": "Mon, 09 Nov 2026 19:00:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "ChatGPT Enterprise is now available through AWS Marketplace, helping organizations simplify procurement through existing AWS purchasing and billing relationships."
-  },
-  {
-    "id": "https://techcrunch.com/?p=3186273",
-    "title": "Anthropic joins AI’s natural gas frenzy, buys $3.4B worth of turbines",
-    "link": "https://techcrunch.com/2026/11/09/anthropic-joins-ais-natural-gas-frenzy-buys-3-4b-worth-of-turbines/",
-    "pubDate": "Mon, 09 Nov 2026 16:56:54 +0000",
-    "source": "TechCrunch - Anthropic",
-    "category": "Claude",
-    "summary": "Anthropic bought billions of dollars' worth of natural gas turbines in a deal that could give it buyer's remorse."
-  },
-  {
-    "id": "https://huggingface.co/blog/nvidia/nemotron-personas-finance-japan",
-    "title": "Nemotron-Personas-Finance-Japan: A Synthetic Dataset Capturing Japan's Demographics and Financial Context ",
-    "link": "https://huggingface.co/blog/nvidia/nemotron-personas-finance-japan",
-    "pubDate": "Mon, 09 Nov 2026 15:05:57 GMT",
-    "source": "Hugging Face Blog",
-    "category": "Open Source",
-    "summary": ""
-  },
-  {
-    "id": "https://openai.com/index/control-room",
-    "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
-    "link": "https://openai.com/index/control-room",
-    "pubDate": "Mon, 09 Nov 2026 13:00:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise."
   }
 ]
