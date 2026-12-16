@@ -1,5 +1,23 @@
 [
   {
+    "id": "https://techcrunch.com/?p=3199892",
+    "title": "State AGs say they don’t need new laws to rein in frontier AI",
+    "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+    "pubDate": "Wed, 16 Dec 2026 20:48:54 +0000",
+    "source": "TechCrunch - Anthropic",
+    "category": "Claude",
+    "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new "
+  },
+  {
+    "id": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "pubDate": "Wed, 16 Dec 2026 20:03:38 +0000",
+    "source": "Google DeepMind Blog",
+    "category": "Gemini",
+    "summary": ""
+  },
+  {
     "id": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
     "title": "Advancing frontier cyber defense with Gemini Titanium",
     "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
@@ -16,6 +34,15 @@
     "source": "Hugging Face Blog",
     "category": "Open Source",
     "summary": ""
+  },
+  {
+    "id": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "pubDate": "Wed, 16 Dec 2026 00:00:00 GMT",
+    "source": "OpenAI Blog",
+    "category": "ChatGPT",
+    "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
   },
   {
     "id": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
@@ -1771,32 +1798,5 @@
     "source": "OpenAI Blog",
     "category": "ChatGPT",
     "summary": "A conversation with Sam Nickless, Partner and Chief Executive Officer at Gilbert + Tobin."
-  },
-  {
-    "id": "https://techcrunch.com/?p=3187315",
-    "title": "OpenAI’s quarterly revenue reportedly crosses $10B for the first time",
-    "link": "https://techcrunch.com/2026/11/11/openais-quarterly-revenue-reportedly-crosses-10b-for-the-first-time/",
-    "pubDate": "Wed, 11 Nov 2026 16:14:44 +0000",
-    "source": "TechCrunch - Anthropic",
-    "category": "Claude",
-    "summary": "Sales of $10 billion represents an almost 50% jump from revenue of $6.7 billion the company recorded in the second quarter."
-  },
-  {
-    "id": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-    "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-    "link": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-    "pubDate": "Wed, 11 Nov 2026 15:00:15 +0000",
-    "source": "Google DeepMind Blog",
-    "category": "Gemini",
-    "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease."
-  },
-  {
-    "id": "https://openai.com/index/chatgpt-plus-for-veterans",
-    "title": "ChatGPT Plus for veterans and servicemembers",
-    "link": "https://openai.com/index/chatgpt-plus-for-veterans",
-    "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "More than 20,000 veterans and transitioning service members have claimed a free year of ChatGPT Plus. See how they use it to prepare for civilian careers."
   }
 ]

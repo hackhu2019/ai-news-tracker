@@ -5,9 +5,27 @@
     <link>https://hackhu2019.github.io/ai-news-tracker/</link>
     <description>聚合 Claude、ChatGPT、Gemini 等一流 AI 模型的最新动态</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 16 Dec 2026 16:00:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:48:54 +0000</lastBuildDate>
     <atom:link href="https://hackhu2019.github.io/ai-news-tracker/feed.xml" rel="self" type="application/rss+xml"/>
     
+    <item>
+      <title><![CDATA[State AGs say they don’t need new laws to rein in frontier AI]]></title>
+      <link>https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/</link>
+      <guid>https://techcrunch.com/?p=3199892</guid>
+      <pubDate>Wed, 16 Dec 2026 20:48:54 +0000</pubDate>
+      <category>Claude</category>
+      <description><![CDATA[Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new ]]></description>
+      <source url="https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/">TechCrunch - Anthropic</source>
+    </item>
+    <item>
+      <title><![CDATA[Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1]]></title>
+      <link>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/</link>
+      <guid>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/</guid>
+      <pubDate>Wed, 16 Dec 2026 20:03:38 +0000</pubDate>
+      <category>Gemini</category>
+      <description><![CDATA[]]></description>
+      <source url="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/">Google DeepMind Blog</source>
+    </item>
     <item>
       <title><![CDATA[Advancing frontier cyber defense with Gemini Titanium]]></title>
       <link>https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/</link>
@@ -25,6 +43,15 @@
       <category>Open Source</category>
       <description><![CDATA[]]></description>
       <source url="https://huggingface.co/blog/huggingface/hugging-face-memo-series-security">Hugging Face Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[How Brex is testing Daybreak to speed up security reviews]]></title>
+      <link>https://openai.com/business/customer-stories/brex-daybreak-security-reviews</link>
+      <guid>https://openai.com/business/customer-stories/brex-daybreak-security-reviews</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>ChatGPT</category>
+      <description><![CDATA[Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.]]></description>
+      <source url="https://openai.com/business/customer-stories/brex-daybreak-security-reviews">OpenAI Blog</source>
     </item>
     <item>
       <title><![CDATA[How Deutsche Telekom turns conversation into connection]]></title>
@@ -430,33 +457,6 @@
       <category>Open Source</category>
       <description><![CDATA[]]></description>
       <source url="https://huggingface.co/blog/evaleval-eu-ai-office">Hugging Face Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)]]></title>
-      <link>https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</link>
-      <guid>https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</guid>
-      <pubDate>Wed, 09 Dec 2026 19:14:53 GMT</pubDate>
-      <category>Open Source</category>
-      <description><![CDATA[]]></description>
-      <source url="https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx">Hugging Face Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Claude’s new explore page will let you find artifacts created by your colleagues]]></title>
-      <link>https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/</link>
-      <guid>https://techcrunch.com/?p=3197251</guid>
-      <pubDate>Wed, 09 Dec 2026 19:00:00 +0000</pubDate>
-      <category>Claude</category>
-      <description><![CDATA[Anthropic is also releasing a curated page of public artifacts.]]></description>
-      <source url="https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/">TechCrunch - Anthropic</source>
-    </item>
-    <item>
-      <title><![CDATA[OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm]]></title>
-      <link>https://openai.com/index/violence-interventions-in-chatgpt</link>
-      <guid>https://openai.com/index/violence-interventions-in-chatgpt</guid>
-      <pubDate>Wed, 09 Dec 2026 18:00:00 GMT</pubDate>
-      <category>ChatGPT</category>
-      <description><![CDATA[Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.]]></description>
-      <source url="https://openai.com/index/violence-interventions-in-chatgpt">OpenAI Blog</source>
     </item>
   </channel>
 </rss>
