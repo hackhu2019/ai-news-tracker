@@ -1,5 +1,59 @@
 [
   {
+    "id": "https://techcrunch.com/?p=3200773",
+    "title": "Mercor acknowledges customers paused projects after security incident",
+    "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+    "pubDate": "Thu, 17 Dec 2026 20:58:38 +0000",
+    "source": "TechCrunch - Anthropic",
+    "category": "Claude",
+    "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims."
+  },
+  {
+    "id": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "pubDate": "Thu, 17 Dec 2026 19:24:18 GMT",
+    "source": "Hugging Face Blog",
+    "category": "Open Source",
+    "summary": ""
+  },
+  {
+    "id": "https://techcrunch.com/?p=3200622",
+    "title": "Mistral takes aim at China’s open AI dominance with two new models",
+    "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+    "pubDate": "Thu, 17 Dec 2026 18:29:37 +0000",
+    "source": "TechCrunch - DeepSeek",
+    "category": "China AI",
+    "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
+  },
+  {
+    "id": "https://techcrunch.com/?p=3200560",
+    "title": "Claude will now let you trigger tasks and write emails by voice",
+    "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+    "pubDate": "Thu, 17 Dec 2026 18:00:08 +0000",
+    "source": "TechCrunch - Anthropic",
+    "category": "Claude",
+    "summary": "Claude can also now live translate a conversation with another person"
+  },
+  {
+    "id": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "pubDate": "Thu, 17 Dec 2026 17:52:43 GMT",
+    "source": "Hugging Face Blog",
+    "category": "Open Source",
+    "summary": ""
+  },
+  {
+    "id": "https://openai.com/index/global-post-election-report",
+    "title": "Global post-election report",
+    "link": "https://openai.com/index/global-post-election-report",
+    "pubDate": "Thu, 17 Dec 2026 17:00:00 GMT",
+    "source": "OpenAI Blog",
+    "category": "ChatGPT",
+    "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
+  },
+  {
     "id": "https://techcrunch.com/?p=3200117",
     "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
     "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
@@ -7,6 +61,24 @@
     "source": "TechCrunch - Anthropic",
     "category": "Claude",
     "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability"
+  },
+  {
+    "id": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "pubDate": "Thu, 17 Dec 2026 00:00:00 GMT",
+    "source": "Hugging Face Blog",
+    "category": "Open Source",
+    "summary": ""
+  },
+  {
+    "id": "https://huggingface.co/blog/smolswarm",
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "link": "https://huggingface.co/blog/smolswarm",
+    "pubDate": "Thu, 17 Dec 2026 00:00:00 GMT",
+    "source": "Hugging Face Blog",
+    "category": "Open Source",
+    "summary": ""
   },
   {
     "id": "https://openai.com/business/customer-stories/perfectted",
@@ -1726,77 +1798,5 @@
     "source": "OpenAI Blog",
     "category": "ChatGPT",
     "summary": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment."
-  },
-  {
-    "id": "https://openai.com/business/customer-stories/amplitude",
-    "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-    "link": "https://openai.com/business/customer-stories/amplitude",
-    "pubDate": "Thu, 12 Nov 2026 20:00:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact."
-  },
-  {
-    "id": "https://openai.com/index/amplitude",
-    "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-    "link": "https://openai.com/index/amplitude",
-    "pubDate": "Thu, 12 Nov 2026 20:00:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact."
-  },
-  {
-    "id": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-    "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-    "link": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-    "pubDate": "Thu, 12 Nov 2026 19:07:35 GMT",
-    "source": "Hugging Face Blog",
-    "category": "Open Source",
-    "summary": ""
-  },
-  {
-    "id": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-    "title": "Introducing Gemini 4 Hydrogen",
-    "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-    "pubDate": "Thu, 12 Nov 2026 18:00:50 +0000",
-    "source": "Google DeepMind Blog",
-    "category": "Gemini",
-    "summary": ""
-  },
-  {
-    "id": "https://openai.com/business/customer-stories/gondola",
-    "title": "Gondola doubles revenue as its team builds more with Codex",
-    "link": "https://openai.com/business/customer-stories/gondola",
-    "pubDate": "Thu, 12 Nov 2026 12:00:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "Gondola helps creatives get credit and get hired, with Codex raising its lead engineer’s output by 50% and ChatGPT simplifying daily work."
-  },
-  {
-    "id": "https://openai.com/business/customer-stories/holidays-extras-codex",
-    "title": "Holiday Extras is rethinking what it can build with Codex",
-    "link": "https://openai.com/business/customer-stories/holidays-extras-codex",
-    "pubDate": "Thu, 12 Nov 2026 09:30:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth."
-  },
-  {
-    "id": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
-    "title": "ChatGPT Ads increases its market presence in 44 countries",
-    "link": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
-    "pubDate": "Thu, 12 Nov 2026 00:00:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "Aleph selected as ChatGPT Ads’ exclusive reseller in 44 countries to offer local invoicing, in-person support and local market expertise to brands and agencies"
-  },
-  {
-    "id": "https://openai.com/index/children-first-declaration",
-    "title": "Supporting research on AI and children’s safety",
-    "link": "https://openai.com/index/children-first-declaration",
-    "pubDate": "Thu, 12 Nov 2026 00:00:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people."
   }
 ]
