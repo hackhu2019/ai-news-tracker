@@ -5,9 +5,18 @@
     <link>https://hackhu2019.github.io/ai-news-tracker/</link>
     <description>聚合 Claude、ChatGPT、Gemini 等一流 AI 模型的最新动态</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 17 Dec 2026 20:58:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 22:51:03 GMT</lastBuildDate>
     <atom:link href="https://hackhu2019.github.io/ai-news-tracker/feed.xml" rel="self" type="application/rss+xml"/>
     
+    <item>
+      <title><![CDATA[Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents]]></title>
+      <link>https://huggingface.co/blog/nvidia/nemotron-decide-handoff</link>
+      <guid>https://huggingface.co/blog/nvidia/nemotron-decide-handoff</guid>
+      <pubDate>Thu, 17 Dec 2026 22:51:03 GMT</pubDate>
+      <category>Open Source</category>
+      <description><![CDATA[]]></description>
+      <source url="https://huggingface.co/blog/nvidia/nemotron-decide-handoff">Hugging Face Blog</source>
+    </item>
     <item>
       <title><![CDATA[Mercor acknowledges customers paused projects after security incident]]></title>
       <link>https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/</link>
@@ -448,15 +457,6 @@
       <category>Gemini</category>
       <description><![CDATA[]]></description>
       <source url="https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/">Google DeepMind Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Training the next Olmo with Google Cloud TPUs]]></title>
-      <link>https://huggingface.co/blog/allenai/google-cloud-neurips</link>
-      <guid>https://huggingface.co/blog/allenai/google-cloud-neurips</guid>
-      <pubDate>Thu, 10 Dec 2026 15:05:52 GMT</pubDate>
-      <category>Open Source</category>
-      <description><![CDATA[]]></description>
-      <source url="https://huggingface.co/blog/allenai/google-cloud-neurips">Hugging Face Blog</source>
     </item>
   </channel>
 </rss>
