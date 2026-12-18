@@ -1,5 +1,14 @@
 [
   {
+    "id": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "pubDate": "Fri, 18 Dec 2026 05:00:13 GMT",
+    "source": "Hugging Face Blog",
+    "category": "Open Source",
+    "summary": ""
+  },
+  {
     "id": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
     "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
     "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -1789,14 +1798,5 @@
     "source": "OpenAI Blog",
     "category": "ChatGPT",
     "summary": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections."
-  },
-  {
-    "id": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
-    "title": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem",
-    "link": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
-    "pubDate": "Fri, 13 Nov 2026 14:05:22 GMT",
-    "source": "Hugging Face Blog",
-    "category": "Open Source",
-    "summary": ""
   }
 ]
