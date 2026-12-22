@@ -5,9 +5,45 @@
     <link>https://hackhu2019.github.io/ai-news-tracker/</link>
     <description>聚合 Claude、ChatGPT、Gemini 等一流 AI 模型的最新动态</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 19:30:00 +0000</lastBuildDate>
     <atom:link href="https://hackhu2019.github.io/ai-news-tracker/feed.xml" rel="self" type="application/rss+xml"/>
     
+    <item>
+      <title><![CDATA[Anthropic releases new Sonnet and Opus models with enhanced 3D skills]]></title>
+      <link>https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/</link>
+      <guid>https://techcrunch.com/?p=3201963</guid>
+      <pubDate>Mon, 21 Dec 2026 19:30:00 +0000</pubDate>
+      <category>Claude</category>
+      <description><![CDATA[Pricing will remain the same for both models.]]></description>
+      <source url="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/">TechCrunch - Anthropic</source>
+    </item>
+    <item>
+      <title><![CDATA[Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters]]></title>
+      <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
+      <guid>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</guid>
+      <pubDate>Mon, 21 Dec 2026 18:12:39 GMT</pubDate>
+      <category>Open Source</category>
+      <description><![CDATA[]]></description>
+      <source url="https://huggingface.co/blog/LiquidAI/lfm3-dflash2">Hugging Face Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano]]></title>
+      <link>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</link>
+      <guid>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</guid>
+      <pubDate>Mon, 21 Dec 2026 17:08:49 GMT</pubDate>
+      <category>Open Source</category>
+      <description><![CDATA[]]></description>
+      <source url="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck">Hugging Face Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots]]></title>
+      <link>https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/</link>
+      <guid>https://techcrunch.com/?p=3201834</guid>
+      <pubDate>Mon, 21 Dec 2026 14:34:10 +0000</pubDate>
+      <category>Claude</category>
+      <description><![CDATA[Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.]]></description>
+      <source url="https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/">TechCrunch - Anthropic</source>
+    </item>
     <item>
       <title><![CDATA[Introducing OpenAI Voyager]]></title>
       <link>https://openai.com/index/voyager</link>
@@ -34,6 +70,15 @@
       <category>ChatGPT</category>
       <description><![CDATA[OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.]]></description>
       <source url="https://openai.com/index/next-generation-game-development">OpenAI Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak]]></title>
+      <link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
+      <guid>https://openai.com/index/introducing-gpt-6-2-cyber</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <category>ChatGPT</category>
+      <description><![CDATA[Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.]]></description>
+      <source url="https://openai.com/index/introducing-gpt-6-2-cyber">OpenAI Blog</source>
     </item>
     <item>
       <title><![CDATA[Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?]]></title>
@@ -412,51 +457,6 @@
       <category>Open Source</category>
       <description><![CDATA[]]></description>
       <source url="https://huggingface.co/blog/phonon-small">Hugging Face Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Programmatic Inference: Compiling Requests into Self-Verifying Programs]]></title>
-      <link>https://huggingface.co/blog/ibm-research/programmatic-inference</link>
-      <guid>https://huggingface.co/blog/ibm-research/programmatic-inference</guid>
-      <pubDate>Mon, 14 Dec 2026 21:49:44 GMT</pubDate>
-      <category>Open Source</category>
-      <description><![CDATA[]]></description>
-      <source url="https://huggingface.co/blog/ibm-research/programmatic-inference">Hugging Face Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”]]></title>
-      <link>https://openai.com/index/norad-tracks-santa-2026</link>
-      <guid>https://openai.com/index/norad-tracks-santa-2026</guid>
-      <pubDate>Mon, 14 Dec 2026 20:00:00 GMT</pubDate>
-      <category>ChatGPT</category>
-      <description><![CDATA[Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.]]></description>
-      <source url="https://openai.com/index/norad-tracks-santa-2026">OpenAI Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Meet Skydive]]></title>
-      <link>https://openai.com/index/meet-skydive</link>
-      <guid>https://openai.com/index/meet-skydive</guid>
-      <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
-      <category>ChatGPT</category>
-      <description><![CDATA[Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.]]></description>
-      <source url="https://openai.com/index/meet-skydive">OpenAI Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Is insurance the answer?]]></title>
-      <link>https://openai.com/index/is-insurance-the-answer</link>
-      <guid>https://openai.com/index/is-insurance-the-answer</guid>
-      <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
-      <category>ChatGPT</category>
-      <description><![CDATA[Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.]]></description>
-      <source url="https://openai.com/index/is-insurance-the-answer">OpenAI Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Preserving human understanding in the age of superintelligence]]></title>
-      <link>https://openai.com/index/preserving-human-understanding</link>
-      <guid>https://openai.com/index/preserving-human-understanding</guid>
-      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
-      <category>ChatGPT</category>
-      <description><![CDATA[OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.]]></description>
-      <source url="https://openai.com/index/preserving-human-understanding">OpenAI Blog</source>
     </item>
   </channel>
 </rss>
