@@ -5,9 +5,45 @@
     <link>https://hackhu2019.github.io/ai-news-tracker/</link>
     <description>聚合 Claude、ChatGPT、Gemini 等一流 AI 模型的最新动态</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 19:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:00:00 GMT</lastBuildDate>
     <atom:link href="https://hackhu2019.github.io/ai-news-tracker/feed.xml" rel="self" type="application/rss+xml"/>
     
+    <item>
+      <title><![CDATA[The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra]]></title>
+      <link>https://openai.com/index/chatgpt-financial-services-updates</link>
+      <guid>https://openai.com/index/chatgpt-financial-services-updates</guid>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 GMT</pubDate>
+      <category>ChatGPT</category>
+      <description><![CDATA[Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.]]></description>
+      <source url="https://openai.com/index/chatgpt-financial-services-updates">OpenAI Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[Are we in the middle of the next crypto war?]]></title>
+      <link>https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/</link>
+      <guid>https://techcrunch.com/?p=3197330</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 +0000</pubDate>
+      <category>Claude</category>
+      <description><![CDATA[Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryp]]></description>
+      <source url="https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/">TechCrunch - Anthropic</source>
+    </item>
+    <item>
+      <title><![CDATA[An update on OpenAI’s approach to safety cases]]></title>
+      <link>https://openai.com/index/openai-safety-cases-update</link>
+      <guid>https://openai.com/index/openai-safety-cases-update</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <category>ChatGPT</category>
+      <description><![CDATA[OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.]]></description>
+      <source url="https://openai.com/index/openai-safety-cases-update">OpenAI Blog</source>
+    </item>
+    <item>
+      <title><![CDATA[Opening an OpenAI Office in Canada]]></title>
+      <link>https://openai.com/index/opening-an-openai-office-in-canada</link>
+      <guid>https://openai.com/index/opening-an-openai-office-in-canada</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>ChatGPT</category>
+      <description><![CDATA[OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.]]></description>
+      <source url="https://openai.com/index/opening-an-openai-office-in-canada">OpenAI Blog</source>
+    </item>
     <item>
       <title><![CDATA[Anthropic releases new Sonnet and Opus models with enhanced 3D skills]]></title>
       <link>https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/</link>
@@ -421,42 +457,6 @@
       <category>Open Source</category>
       <description><![CDATA[]]></description>
       <source url="https://huggingface.co/blog/ibm-research/rad-tfm">Hugging Face Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Gemini Decision 2: A frontier decision model]]></title>
-      <link>https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/</link>
-      <guid>https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/</guid>
-      <pubDate>Tue, 15 Dec 2026 09:55:26 +0000</pubDate>
-      <category>Gemini</category>
-      <description><![CDATA[]]></description>
-      <source url="https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/">Google DeepMind Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[How Meesho lets AI clear low-risk pull requests]]></title>
-      <link>https://openai.com/business/customer-stories/meesho-code-review-codex</link>
-      <guid>https://openai.com/business/customer-stories/meesho-code-review-codex</guid>
-      <pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
-      <category>ChatGPT</category>
-      <description><![CDATA[Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.]]></description>
-      <source url="https://openai.com/business/customer-stories/meesho-code-review-codex">OpenAI Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[AI use is accelerating. So is the gap between companies.]]></title>
-      <link>https://openai.com/index/enterprise-ai-in-2027</link>
-      <guid>https://openai.com/index/enterprise-ai-in-2027</guid>
-      <pubDate>Tue, 15 Dec 2026 06:00:00 GMT</pubDate>
-      <category>ChatGPT</category>
-      <description><![CDATA[Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.]]></description>
-      <source url="https://openai.com/index/enterprise-ai-in-2027">OpenAI Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Introducing Diffusers.js: local image, video and music generation in your browser]]></title>
-      <link>https://huggingface.co/blog/diffusersjs</link>
-      <guid>https://huggingface.co/blog/diffusersjs</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Open Source</category>
-      <description><![CDATA[]]></description>
-      <source url="https://huggingface.co/blog/diffusersjs">Hugging Face Blog</source>
     </item>
   </channel>
 </rss>
