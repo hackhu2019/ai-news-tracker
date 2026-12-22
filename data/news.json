@@ -63,6 +63,15 @@
     "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
   },
   {
+    "id": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "pubDate": "Mon, 21 Dec 2026 00:00:00 GMT",
+    "source": "OpenAI Blog",
+    "category": "ChatGPT",
+    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean."
+  },
+  {
     "id": "https://openai.com/index/introducing-gpt-6-2-cyber",
     "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
     "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
@@ -1789,14 +1798,5 @@
     "source": "OpenAI Blog",
     "category": "ChatGPT",
     "summary": "Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API."
-  },
-  {
-    "id": "https://techcrunch.com/?p=3189496",
-    "title": "AI models can be tricked into identifying civilians as military targets by telling them it’s a game",
-    "link": "https://techcrunch.com/2026/11/17/ai-models-can-be-tricked-into-identifying-civilians-as-military-targets-by-telling-them-its-a-game/",
-    "pubDate": "Tue, 17 Nov 2026 17:20:41 +0000",
-    "source": "TechCrunch - Anthropic",
-    "category": "Claude",
-    "summary": "Vals, a San Francisco-based AI evaluation startup, tested whether leading AI models could be manipulated into participating in autonomous warfare. They usually compiled."
   }
 ]

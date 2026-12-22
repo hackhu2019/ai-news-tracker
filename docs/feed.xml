@@ -72,6 +72,15 @@
       <source url="https://openai.com/index/next-generation-game-development">OpenAI Blog</source>
     </item>
     <item>
+      <title><![CDATA[Hebbia gets the right answer in 40% fewer steps with GPT-6.3]]></title>
+      <link>https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</link>
+      <guid>https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <category>ChatGPT</category>
+      <description><![CDATA[With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.]]></description>
+      <source url="https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra">OpenAI Blog</source>
+    </item>
+    <item>
       <title><![CDATA[Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak]]></title>
       <link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
       <guid>https://openai.com/index/introducing-gpt-6-2-cyber</guid>
@@ -448,15 +457,6 @@
       <category>Open Source</category>
       <description><![CDATA[]]></description>
       <source url="https://huggingface.co/blog/diffusersjs">Hugging Face Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB]]></title>
-      <link>https://huggingface.co/blog/phonon-small</link>
-      <guid>https://huggingface.co/blog/phonon-small</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Open Source</category>
-      <description><![CDATA[]]></description>
-      <source url="https://huggingface.co/blog/phonon-small">Hugging Face Blog</source>
     </item>
   </channel>
 </rss>
