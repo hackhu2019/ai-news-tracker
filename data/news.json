@@ -1,5 +1,23 @@
 [
   {
+    "id": "https://techcrunch.com/?p=3203045",
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "pubDate": "Wed, 23 Dec 2026 18:51:10 +0000",
+    "source": "TechCrunch - Anthropic",
+    "category": "Claude",
+    "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers e"
+  },
+  {
+    "id": "https://openai.com/index/animating-worlds",
+    "title": "Animating worlds",
+    "link": "https://openai.com/index/animating-worlds",
+    "pubDate": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "source": "OpenAI Blog",
+    "category": "ChatGPT",
+    "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations."
+  },
+  {
     "id": "https://openai.com/index/chatgpt-financial-services-updates",
     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
     "link": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -16,6 +34,15 @@
     "source": "TechCrunch - Anthropic",
     "category": "Claude",
     "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryp"
+  },
+  {
+    "id": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "title": "Bringing real-time security oversight to AI agents",
+    "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "pubDate": "Tue, 22 Dec 2026 14:02:46 +0000",
+    "source": "Google DeepMind Blog",
+    "category": "Gemini",
+    "summary": "An early assessment of Google DeepMind’s built-in security oversight agent."
   },
   {
     "id": "https://openai.com/index/openai-safety-cases-update",
@@ -1771,32 +1798,5 @@
     "source": "OpenAI Blog",
     "category": "ChatGPT",
     "summary": "See how Codex runs commands on your machine while enforcing the filesystem and network limits you control across macOS, Linux, and Windows."
-  },
-  {
-    "id": "https://openai.com/index/managing-frontier-ai-risk",
-    "title": "Managing frontier AI risk: From training to deployment",
-    "link": "https://openai.com/index/managing-frontier-ai-risk",
-    "pubDate": "Wed, 18 Nov 2026 06:00:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring."
-  },
-  {
-    "id": "https://openai.com/index/advancing-chip-design-with-our-models",
-    "title": "Advancing chip design with OpenAI models",
-    "link": "https://openai.com/index/advancing-chip-design-with-our-models",
-    "pubDate": "Wed, 18 Nov 2026 00:00:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra."
-  },
-  {
-    "id": "https://huggingface.co/blog/moe-expert-streaming",
-    "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
-    "link": "https://huggingface.co/blog/moe-expert-streaming",
-    "pubDate": "Wed, 18 Nov 2026 00:00:00 GMT",
-    "source": "Hugging Face Blog",
-    "category": "Open Source",
-    "summary": ""
   }
 ]

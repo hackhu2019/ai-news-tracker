@@ -5,9 +5,27 @@
     <link>https://hackhu2019.github.io/ai-news-tracker/</link>
     <description>聚合 Claude、ChatGPT、Gemini 等一流 AI 模型的最新动态</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:51:10 +0000</lastBuildDate>
     <atom:link href="https://hackhu2019.github.io/ai-news-tracker/feed.xml" rel="self" type="application/rss+xml"/>
     
+    <item>
+      <title><![CDATA[Inside Anthropic, AI agents run the show and humans try to catch up]]></title>
+      <link>https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/</link>
+      <guid>https://techcrunch.com/?p=3203045</guid>
+      <pubDate>Wed, 23 Dec 2026 18:51:10 +0000</pubDate>
+      <category>Claude</category>
+      <description><![CDATA[Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers e]]></description>
+      <source url="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/">TechCrunch - Anthropic</source>
+    </item>
+    <item>
+      <title><![CDATA[Animating worlds]]></title>
+      <link>https://openai.com/index/animating-worlds</link>
+      <guid>https://openai.com/index/animating-worlds</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>ChatGPT</category>
+      <description><![CDATA[A deeper preview of how artists can use AI to create and refine fully editable animations.]]></description>
+      <source url="https://openai.com/index/animating-worlds">OpenAI Blog</source>
+    </item>
     <item>
       <title><![CDATA[The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra]]></title>
       <link>https://openai.com/index/chatgpt-financial-services-updates</link>
@@ -25,6 +43,15 @@
       <category>Claude</category>
       <description><![CDATA[Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryp]]></description>
       <source url="https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/">TechCrunch - Anthropic</source>
+    </item>
+    <item>
+      <title><![CDATA[Bringing real-time security oversight to AI agents]]></title>
+      <link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
+      <guid>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</guid>
+      <pubDate>Tue, 22 Dec 2026 14:02:46 +0000</pubDate>
+      <category>Gemini</category>
+      <description><![CDATA[An early assessment of Google DeepMind’s built-in security oversight agent.]]></description>
+      <source url="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">Google DeepMind Blog</source>
     </item>
     <item>
       <title><![CDATA[An update on OpenAI’s approach to safety cases]]></title>
@@ -430,33 +457,6 @@
       <category>ChatGPT</category>
       <description><![CDATA[OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.]]></description>
       <source url="https://openai.com/index/dynamic-weird-machine-programming">OpenAI Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[How Gemini 4 is helping scientists accelerate their research]]></title>
-      <link>https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/</link>
-      <guid>https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/</guid>
-      <pubDate>Tue, 15 Dec 2026 17:53:30 +0000</pubDate>
-      <category>Gemini</category>
-      <description><![CDATA[]]></description>
-      <source url="https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/">Google DeepMind Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation]]></title>
-      <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</link>
-      <guid>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</guid>
-      <pubDate>Tue, 15 Dec 2026 15:47:52 GMT</pubDate>
-      <category>Open Source</category>
-      <description><![CDATA[]]></description>
-      <source url="https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm">Hugging Face Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[Building Robust and Domain-Adapted Tabular Foundation Models]]></title>
-      <link>https://huggingface.co/blog/ibm-research/rad-tfm</link>
-      <guid>https://huggingface.co/blog/ibm-research/rad-tfm</guid>
-      <pubDate>Tue, 15 Dec 2026 15:13:08 GMT</pubDate>
-      <category>Open Source</category>
-      <description><![CDATA[]]></description>
-      <source url="https://huggingface.co/blog/ibm-research/rad-tfm">Hugging Face Blog</source>
     </item>
   </channel>
 </rss>
