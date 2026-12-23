@@ -1782,18 +1782,18 @@
     "summary": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring."
   },
   {
-    "id": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-    "link": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+    "id": "https://openai.com/index/advancing-chip-design-with-our-models",
+    "title": "Advancing chip design with OpenAI models",
+    "link": "https://openai.com/index/advancing-chip-design-with-our-models",
     "pubDate": "Wed, 18 Nov 2026 00:00:00 GMT",
     "source": "OpenAI Blog",
     "category": "ChatGPT",
-    "summary": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories."
+    "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra."
   },
   {
-    "id": "https://huggingface.co/blog/rumble-2-flash",
-    "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
-    "link": "https://huggingface.co/blog/rumble-2-flash",
+    "id": "https://huggingface.co/blog/moe-expert-streaming",
+    "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+    "link": "https://huggingface.co/blog/moe-expert-streaming",
     "pubDate": "Wed, 18 Nov 2026 00:00:00 GMT",
     "source": "Hugging Face Blog",
     "category": "Open Source",
