@@ -1782,6 +1782,15 @@
     "summary": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions."
   },
   {
+    "id": "https://openai.com/index/research-acceleration-jagged-frontier",
+    "title": "Research acceleration: The jagged frontier",
+    "link": "https://openai.com/index/research-acceleration-jagged-frontier",
+    "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
+    "source": "OpenAI Blog",
+    "category": "ChatGPT",
+    "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement."
+  },
+  {
     "id": "https://openai.com/business/customer-stories/sumitomo-life",
     "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
     "link": "https://openai.com/business/customer-stories/sumitomo-life",
@@ -1789,14 +1798,5 @@
     "source": "OpenAI Blog",
     "category": "ChatGPT",
     "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption."
-  },
-  {
-    "id": "https://openai.com/index/inside-the-codex-sandbox",
-    "title": "Inside the Codex sandbox",
-    "link": "https://openai.com/index/inside-the-codex-sandbox",
-    "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
-    "source": "OpenAI Blog",
-    "category": "ChatGPT",
-    "summary": "See how Codex runs commands on your machine while enforcing the filesystem and network limits you control across macOS, Linux, and Windows."
   }
 ]
