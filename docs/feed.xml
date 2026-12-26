@@ -5,9 +5,18 @@
     <link>https://hackhu2019.github.io/ai-news-tracker/</link>
     <description>聚合 Claude、ChatGPT、Gemini 等一流 AI 模型的最新动态</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:51:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:25:29 +0000</lastBuildDate>
     <atom:link href="https://hackhu2019.github.io/ai-news-tracker/feed.xml" rel="self" type="application/rss+xml"/>
     
+    <item>
+      <title><![CDATA[2026 was the year AI pace-quitting became a thing]]></title>
+      <link>https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/</link>
+      <guid>https://techcrunch.com/?p=3203654</guid>
+      <pubDate>Fri, 25 Dec 2026 23:25:29 +0000</pubDate>
+      <category>Claude</category>
+      <description><![CDATA[Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence i]]></description>
+      <source url="https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/">TechCrunch - Anthropic</source>
+    </item>
     <item>
       <title><![CDATA[Inside Anthropic, AI agents run the show and humans try to catch up]]></title>
       <link>https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/</link>
@@ -448,15 +457,6 @@
       <category>Open Source</category>
       <description><![CDATA[]]></description>
       <source url="https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model">Hugging Face Blog</source>
-    </item>
-    <item>
-      <title><![CDATA[The judgement bubble]]></title>
-      <link>https://openai.com/index/the-judgement-bubble</link>
-      <guid>https://openai.com/index/the-judgement-bubble</guid>
-      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
-      <category>ChatGPT</category>
-      <description><![CDATA[Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.]]></description>
-      <source url="https://openai.com/index/the-judgement-bubble">OpenAI Blog</source>
     </item>
   </channel>
 </rss>
